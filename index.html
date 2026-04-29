@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lin M&ouml;dinger — UX Research &amp; Service Design</title>
+    <meta name="description" content="Portfolio of Lin M&ouml;dinger — UX Research, Product Design and Service Design. Analytical, empathic, creative.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <link rel="stylesheet" href="assets/css/styles.css?v=35">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">
+        <span lang="en">Skip to content</span><span lang="nl">Naar inhoud</span><span lang="de">Zum Inhalt springen</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="#" class="nav__logo">Lin<span class="accent">.</span></a>
+            <button class="nav__toggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__links" id="navLinks">
+                <li><a href="#about"><span lang="en">About</span><span lang="nl">Over</span><span lang="de">&Uuml;ber mich</span></a></li>
+                <li><a href="#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="#skills"><span lang="en">Skills</span><span lang="nl">Vaardigheden</span><span lang="de">Skills</span></a></li>
+                <li><a href="#testimonials"><span lang="en">Testimonials</span><span lang="nl">Referenties</span><span lang="de">Referenzen</span></a></li>
+                <li><a href="#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <p class="hero__subtitle fade-in">
+                    UX Design <span class="hero__sep">|</span> Product Design <span class="hero__sep">|</span> Service Design
+                </p>
+                <h1 class="hero__title fade-in">
+                    <span lang="en">Uncover what people <span class="accent">truly</span> need.</span>
+                    <span lang="nl">Ontdek wat mensen <span class="accent">echt</span> nodig hebben.</span>
+                    <span lang="de">Entdecke, was Menschen <span class="accent">wirklich</span> brauchen.</span>
+                </h1>
+                <div class="hero__actions fade-in">
+                    <a href="#projects" class="btn btn--primary">
+                        <span lang="en">View my work</span>
+                        <span lang="nl">Bekijk mijn werk</span>
+                        <span lang="de">Meine Arbeiten ansehen</span>
+                    </a>
+                    <a href="#contact" class="btn btn--outline">
+                        <span lang="en">Get in touch</span>
+                        <span lang="nl">Neem contact op</span>
+                        <span lang="de">Kontakt aufnehmen</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label fade-in">
+                    <span lang="en">Hello, I am Lin M&ouml;dinger</span><span lang="nl">Hello, I am Lin M&ouml;dinger</span><span lang="de">Hello, I am Lin M&ouml;dinger</span>
+                </span>
+                <h2 class="section__title fade-in">
+                    <span lang="en">Research with <span class="accent">impact</span></span>
+                    <span lang="nl">Onderzoek met <span class="accent">impact</span></span>
+                    <span lang="de">Research mit <span class="accent">Wirkung</span></span>
+                </h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__image fade-in">
+                    <img src="assets/images/LinM%C3%B6dinger_7IV5285-TOP.jpg" alt="Lin M&ouml;dinger" class="about__photo">
+                </div>
+                <div class="about__content fade-in">
+                    <p lang="en" class="about__intro">
+                        I&rsquo;m <strong>Lin M&ouml;dinger</strong>, a UX Researcher and Service Designer based in Utrecht.
+                        I thrive with purpose-driven teams &mdash; SMEs, startups and
+                        organisations working on socially relevant goals &mdash;
+                        where user evidence can shape real decisions, not just slides.
+                    </p>
+                    <p lang="nl" class="about__intro">
+                        Ik ben <strong>Lin M&ouml;dinger</strong>, UX Researcher en Service Designer in Utrecht.
+                        Ik werk het liefst met betekenisgedreven teams &mdash;
+                        MKB, startups en organisaties met maatschappelijk relevante doelen &mdash;
+                        waar gebruikersonderzoek echte beslissingen stuurt, niet alleen slides.
+                    </p>
+                    <p lang="de" class="about__intro">
+                        Ich bin <strong>Lin M&ouml;dinger</strong>, UX Researcherin und Service Designerin mit Sitz in Utrecht.
+                        Am liebsten arbeite ich mit sinnstiftenden Teams &mdash;
+                        KMU, Startups und Organisationen mit gesellschaftlich relevanten Zielen &mdash;
+                        wo Nutzerwissen echte Entscheidungen pr&auml;gt, nicht nur Folien.
+                    </p>
+
+                    <p lang="en">
+                        I work with a Design Thinking approach across research, design, and strategy
+                        to turn complex problems into user-centered solutions.
+                    </p>
+                    <p lang="nl">
+                        Ik werk met een Design Thinking-aanpak over onderzoek, design en strategie heen
+                        om complexe vraagstukken te vertalen naar gebruikersgerichte oplossingen.
+                    </p>
+                    <p lang="de">
+                        Ich arbeite mit einem Design-Thinking-Ansatz &uuml;ber Research, Design und Strategie hinweg,
+                        um komplexe Probleme in nutzerzentrierte L&ouml;sungen zu verwandeln.
+                    </p>
+
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-number">5+</span>
+                            <span class="about__stat-label">
+                                <span lang="en">Years in UX</span>
+                                <span lang="nl">Jaar in UX</span>
+                                <span lang="de">Jahre in UX</span>
+                            </span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-number">10+</span>
+                            <span class="about__stat-label">
+                                <span lang="en">Years in tech &amp; consulting</span>
+                                <span lang="nl">Jaar in tech &amp; consulting</span>
+                                <span lang="de">Jahre in Tech &amp; Consulting</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <a href="about/index.html" class="about__read-more">
+                        <span lang="en">Read more</span><span lang="nl">Lees meer</span><span lang="de">Mehr lesen</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label fade-in">
+                    <span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span>
+                </span>
+                <h2 class="section__title fade-in">
+                    <span lang="en">Selected <span class="accent">work</span></span>
+                    <span lang="nl">Geselecteerd <span class="accent">werk</span></span>
+                    <span lang="de">Ausgew&auml;hlte <span class="accent">Arbeiten</span></span>
+                </h2>
+                <p class="section__subtitle fade-in">
+                    <span lang="en">A selection of projects where my research led to measurable improvements.</span>
+                    <span lang="nl">Een selectie projecten waar mijn onderzoek tot meetbare verbeteringen leidde.</span>
+                    <span lang="de">Eine Auswahl an Projekten, bei denen meine Research zu messbaren Verbesserungen gef&uuml;hrt hat.</span>
+                </p>
+            </div>
+            <div class="projects__carousel">
+                <button type="button" class="projects__nav projects__nav--prev" aria-label="Previous project" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="projects__nav projects__nav--next" aria-label="Next project">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            <div class="projects__grid">
+
+                <!-- Project 1 -->
+                <article class="project-card fade-in">
+                    <div class="project-card__image project-card__image--mascot">
+                        <img src="assets/images/artefacts/asreview-mascot.png?v=2" alt="ASReview mascot — stylised penguin with graduation cap" loading="lazy">
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__tag">Usability Research</p>
+                        <h3 class="project-card__title">
+                            <span lang="en">ASReview &mdash; open-source AI for systematic reviews</span>
+                            <span lang="nl">ASReview &mdash; open-source AI voor systematic reviews</span>
+                            <span lang="de">ASReview &mdash; Open-Source-KI f&uuml;r Systematic Reviews</span>
+                        </h3>
+                        <p class="project-card__description">
+                            <span lang="en">Improved the usability of the ASReview desktop app through usability testing and low-fi prototyping. Delivered an actionable report that shaped ASReview v1.0 and collaborated with developers on implementation.</span>
+                            <span lang="nl">De usability van de ASReview desktop-applicatie verbeterd met usability testing en low-fi prototyping. Een actionable rapport dat bijdroeg aan ASReview v1.0, in nauwe samenwerking met developers.</span>
+                            <span lang="de">Die Usability der ASReview Desktop-App verbessert durch Usability-Tests und Low-fi-Prototyping. Ein umsetzbarer Bericht, der die ASReview v1.0 mitgepr&auml;gt hat &mdash; in enger Zusammenarbeit mit den Entwicklern.</span>
+                        </p>
+                        <a href="case-studies/asreview.html" class="project-card__link">
+                            <span lang="en">Read more</span><span lang="nl">Lees meer</span><span lang="de">Mehr lesen</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card fade-in">
+                    <div class="project-card__image">
+                        <img src="assets/images/artefacts/digitaal-toetsen-phases.png?v=3" alt="Four-phase overview of the digital assessment chain — Voorbereiding, Afname, Beoordeling, Inzage en herkansing — shown as connected circles on a dark background" loading="lazy">
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__tag">Service Design</p>
+                        <h3 class="project-card__title">
+                            <span lang="en">Digital assessment &mdash; Lecturer Journey</span>
+                            <span lang="nl">Digitaal toetsen &mdash; Docent Journey</span>
+                            <span lang="de">Digitale Pr&uuml;fungen &mdash; Dozenten-Journey</span>
+                        </h3>
+                        <p class="project-card__description">
+                            <span lang="en">Mapped the digital assessment chain process across seven faculties at Utrecht University using service blueprints and workshops. Identified bottlenecks, commonalities and concrete recommendations for new assessment software.</span>
+                            <span lang="nl">Het digitale toetsketenproces in kaart gebracht over zeven faculteiten van de Universiteit Utrecht met service blueprints en workshops. Knelpunten, overeenkomsten en concrete aanbevelingen voor nieuwe toetssoftware ge&iuml;dentificeerd.</span>
+                            <span lang="de">Den digitalen Pr&uuml;fungs-Kettenprozess &uuml;ber sieben Fakult&auml;ten der Universit&auml;t Utrecht kartiert &mdash; mit Service Blueprints und Workshops. Engp&auml;sse, Gemeinsamkeiten und konkrete Empfehlungen f&uuml;r neue Pr&uuml;fungssoftware identifiziert.</span>
+                        </p>
+                        <a href="case-studies/digitaal-toetsen.html" class="project-card__link">
+                            <span lang="en">Read more</span><span lang="nl">Lees meer</span><span lang="de">Mehr lesen</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card fade-in">
+                    <div class="project-card__image">
+                        <div class="project-card__image-placeholder">
+                            <span lang="en">Project image</span>
+                            <span lang="nl">Projectafbeelding</span>
+                            <span lang="de">Projektbild</span>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__tag">UX &amp; Process Design</p>
+                        <h3 class="project-card__title">
+                            <span lang="en">Identity &amp; Access Management &mdash; roles &amp; rights</span>
+                            <span lang="nl">Identity &amp; Access Management &mdash; rollen &amp; rechten</span>
+                            <span lang="de">Identity &amp; Access Management &mdash; Rollen &amp; Rechte</span>
+                        </h3>
+                        <p class="project-card__description">
+                            <span lang="en">Usability testing and card sorting with eight staff members across four faculties to validate a new prototype for approving role &amp; rights requests. Co-created prototypes with IAM specialists, engineers and stakeholders.</span>
+                            <span lang="nl">Usability testing en card sorting met acht medewerkers van vier faculteiten om een nieuw prototype voor het beoordelen van rol- en rechtenaanvragen te valideren. Prototypes co-cre&euml;erd met IAM-specialisten, engineers en stakeholders.</span>
+                            <span lang="de">Usability-Tests und Card Sorting mit acht Mitarbeitenden aus vier Fakult&auml;ten, um einen neuen Prototyp f&uuml;r die Genehmigung von Rollen- und Rechteantr&auml;gen zu validieren. Prototypen gemeinsam mit IAM-Spezialist:innen, Engineers und Stakeholdern entwickelt.</span>
+                        </p>
+                        <a href="case-studies/iam-roles-rechten.html" class="project-card__link">
+                            <span lang="en">Read more</span><span lang="nl">Lees meer</span><span lang="de">Mehr lesen</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card fade-in">
+                    <div class="project-card__image">
+                        <img src="assets/images/artefacts/agile-results.png?v=3" alt="Agile transformation survey results — six dimension score cards (Autonomie 4, Focus 3.4, Waarde 4, Agile kennis 3.6, Betrokkenheid 3.2, Informatie 2.9) on a dark background" loading="lazy">
+                    </div>
+                    <div class="project-card__content">
+                        <p class="project-card__tag">Employee Experience Research</p>
+                        <h3 class="project-card__title">
+                            <span lang="en">Agile Transformation survey &mdash; ITS monitoring</span>
+                            <span lang="nl">Agile Transformatie-enqu&ecirc;te &mdash; ITS monitoring</span>
+                            <span lang="de">Agile-Transformation-Umfrage &mdash; ITS-Monitoring</span>
+                        </h3>
+                        <p class="project-card__description">
+                            <span lang="en">Designed and ran a 7-question Likert + open-text survey to monitor how ITS staff at Utrecht University experience an ongoing Agile transformation. Synthesised quantitative and qualitative signals into three prioritised UX recommendations, with a longitudinal measurement plan.</span>
+                            <span lang="nl">Een enqu&ecirc;te met 7 Likert- en open-tekst-vragen ontworpen en uitgevoerd om te monitoren hoe ITS-medewerkers van de Universiteit Utrecht de agile transformatie ervaren. Kwantitatieve en kwalitatieve signalen gesynthetiseerd tot drie geprioriteerde UX-aanbevelingen, met een longitudinaal meetplan.</span>
+                            <span lang="de">Eine 7-Fragen-Umfrage (Likert + offene Texte) entworfen und durchgef&uuml;hrt, um zu monitoren, wie ITS-Mitarbeitende der Universit&auml;t Utrecht die laufende Agile-Transformation erleben. Quantitative und qualitative Signale zu drei priorisierten UX-Empfehlungen synthetisiert &mdash; mit longitudinalem Messplan.</span>
+                        </p>
+                        <a href="case-studies/agile-transformation.html" class="project-card__link">
+                            <span lang="en">Read more</span><span lang="nl">Lees meer</span><span lang="de">Mehr lesen</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label fade-in">
+                    <span lang="en">Skills</span><span lang="nl">Vaardigheden</span><span lang="de">Skills</span>
+                </span>
+                <h2 class="section__title fade-in">
+                    <span lang="en">Methods &amp; <span class="accent">expertise</span></span>
+                    <span lang="nl">Methoden &amp; <span class="accent">expertise</span></span>
+                    <span lang="de">Methoden &amp; <span class="accent">Expertise</span></span>
+                </h2>
+            </div>
+            <!-- Skills constellation graph (desktop) -->
+            <div class="skills-graph-wrap fade-in">
+                <svg class="skills-graph" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skills constellation">
+                  <g class="graph__lines">
+                    <line x1="220" y1="380" x2="80" y2="150" class="graph__link" data-cluster="user-research"/>
+                    <line x1="220" y1="380" x2="1100" y2="120" class="graph__link" data-cluster="user-research"/>
+                    <line x1="220" y1="380" x2="820" y2="270" class="graph__link" data-cluster="user-research"/>
+                    <line x1="220" y1="380" x2="60" y2="680" class="graph__link" data-cluster="user-research"/>
+                    <line x1="220" y1="380" x2="370" y2="705" class="graph__link" data-cluster="user-research"/>
+                    <line x1="990" y1="370" x2="600" y2="90" class="graph__link" data-cluster="product-design"/>
+                    <line x1="990" y1="370" x2="150" y2="290" class="graph__link" data-cluster="product-design"/>
+                    <line x1="990" y1="370" x2="1140" y2="340" class="graph__link" data-cluster="product-design"/>
+                    <line x1="990" y1="370" x2="870" y2="440" class="graph__link" data-cluster="product-design"/>
+                    <line x1="990" y1="370" x2="410" y2="500" class="graph__link" data-cluster="product-design"/>
+                    <line x1="990" y1="370" x2="1110" y2="475" class="graph__link" data-cluster="product-design"/>
+                    <line x1="500" y1="200" x2="95" y2="510" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="500" y1="200" x2="810" y2="95" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="500" y1="200" x2="285" y2="630" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="500" y1="200" x2="1055" y2="665" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="500" y1="200" x2="720" y2="345" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="500" y1="200" x2="370" y2="120" class="graph__link" data-cluster="strategy-service-design"/>
+                    <line x1="680" y1="580" x2="340" y2="440" class="graph__link" data-cluster="facilitation-tools"/>
+                    <line x1="680" y1="580" x2="1010" y2="525" class="graph__link" data-cluster="facilitation-tools"/>
+                    <line x1="680" y1="580" x2="870" y2="690" class="graph__link" data-cluster="facilitation-tools"/>
+                    <line x1="680" y1="580" x2="520" y2="700" class="graph__link" data-cluster="facilitation-tools"/>
+                    <line x1="680" y1="580" x2="600" y2="140" class="graph__link" data-cluster="facilitation-tools"/>
+                  </g>
+                  <g class="graph__nodes">
+                    <a href="skills/detail.html?skill=qualitative-research&amp;category=user-research" class="graph__node graph__node--skill drift drift--a" data-cluster="user-research">
+                      <circle cx="80" cy="150" r="5" class="graph__dot"/>
+                      <text lang="en" x="92" y="154" text-anchor="start" class="graph__label graph__label--skill">Qualitative research</text>
+                      <text lang="nl" x="92" y="154" text-anchor="start" class="graph__label graph__label--skill">Kwalitatief onderzoek</text>
+                      <text lang="de" x="92" y="154" text-anchor="start" class="graph__label graph__label--skill">Qualitative Forschung</text>
+                    </a>
+                    <a href="skills/detail.html?skill=usability-testing&amp;category=user-research" class="graph__node graph__node--skill drift drift--b" data-cluster="user-research">
+                      <circle cx="1100" cy="120" r="5" class="graph__dot"/>
+                      <text lang="en" x="1088" y="124" text-anchor="end" class="graph__label graph__label--skill">Usability testing</text>
+                      <text lang="nl" x="1088" y="124" text-anchor="end" class="graph__label graph__label--skill">Usability testing</text>
+                      <text lang="de" x="1088" y="124" text-anchor="end" class="graph__label graph__label--skill">Usability-Tests</text>
+                    </a>
+                    <a href="skills/detail.html?skill=observation-synthesis&amp;category=user-research" class="graph__node graph__node--skill drift drift--c" data-cluster="user-research">
+                      <circle cx="820" cy="270" r="5" class="graph__dot"/>
+                      <text lang="en" x="820" y="292" text-anchor="middle" class="graph__label graph__label--skill">Observation &amp; synthesis</text>
+                      <text lang="nl" x="820" y="292" text-anchor="middle" class="graph__label graph__label--skill">Observatie &amp; synthese</text>
+                      <text lang="de" x="820" y="292" text-anchor="middle" class="graph__label graph__label--skill">Beobachtung &amp; Synthese</text>
+                    </a>
+                    <a href="skills/detail.html?skill=research-ops&amp;category=user-research" class="graph__node graph__node--skill drift drift--d" data-cluster="user-research">
+                      <circle cx="60" cy="680" r="5" class="graph__dot"/>
+                      <text lang="en" x="72" y="684" text-anchor="start" class="graph__label graph__label--skill">ResearchOps</text>
+                      <text lang="nl" x="72" y="684" text-anchor="start" class="graph__label graph__label--skill">ResearchOps</text>
+                      <text lang="de" x="72" y="684" text-anchor="start" class="graph__label graph__label--skill">ResearchOps</text>
+                    </a>
+                    <a href="skills/detail.html?skill=analysis-presentation&amp;category=user-research" class="graph__node graph__node--skill drift drift--e" data-cluster="user-research">
+                      <circle cx="370" cy="705" r="5" class="graph__dot"/>
+                      <text lang="en" x="370" y="690" text-anchor="middle" class="graph__label graph__label--skill">Analysis &amp; presentation</text>
+                      <text lang="nl" x="370" y="690" text-anchor="middle" class="graph__label graph__label--skill">Analyse &amp; presentatie</text>
+                      <text lang="de" x="370" y="690" text-anchor="middle" class="graph__label graph__label--skill">Analyse &amp; Präsentation</text>
+                    </a>
+                    <a href="skills/detail.html?skill=ideation-user-flows&amp;category=product-design" class="graph__node graph__node--skill drift drift--f" data-cluster="product-design">
+                      <circle cx="600" cy="90" r="5" class="graph__dot"/>
+                      <text lang="en" x="600" y="72" text-anchor="middle" class="graph__label graph__label--skill">Ideation &amp; user flows</text>
+                      <text lang="nl" x="600" y="72" text-anchor="middle" class="graph__label graph__label--skill">Ideatie &amp; user flows</text>
+                      <text lang="de" x="600" y="72" text-anchor="middle" class="graph__label graph__label--skill">Ideation &amp; User Flows</text>
+                    </a>
+                    <a href="skills/detail.html?skill=interaction-design&amp;category=product-design" class="graph__node graph__node--skill drift drift--a" data-cluster="product-design">
+                      <circle cx="150" cy="290" r="5" class="graph__dot"/>
+                      <text lang="en" x="162" y="294" text-anchor="start" class="graph__label graph__label--skill">Interaction design</text>
+                      <text lang="nl" x="162" y="294" text-anchor="start" class="graph__label graph__label--skill">Interactieontwerp</text>
+                      <text lang="de" x="162" y="294" text-anchor="start" class="graph__label graph__label--skill">Interaction Design</text>
+                    </a>
+                    <a href="skills/detail.html?skill=prototyping&amp;category=product-design" class="graph__node graph__node--skill drift drift--b" data-cluster="product-design">
+                      <circle cx="1140" cy="340" r="5" class="graph__dot"/>
+                      <text lang="en" x="1128" y="344" text-anchor="end" class="graph__label graph__label--skill">Prototyping</text>
+                      <text lang="nl" x="1128" y="344" text-anchor="end" class="graph__label graph__label--skill">Prototyping</text>
+                      <text lang="de" x="1128" y="344" text-anchor="end" class="graph__label graph__label--skill">Prototyping</text>
+                    </a>
+                    <a href="skills/detail.html?skill=data-visualisation&amp;category=product-design" class="graph__node graph__node--skill drift drift--c" data-cluster="product-design">
+                      <circle cx="870" cy="440" r="5" class="graph__dot"/>
+                      <text lang="en" x="870" y="462" text-anchor="middle" class="graph__label graph__label--skill">Data visualisation</text>
+                      <text lang="nl" x="870" y="462" text-anchor="middle" class="graph__label graph__label--skill">Datavisualisatie</text>
+                      <text lang="de" x="870" y="462" text-anchor="middle" class="graph__label graph__label--skill">Datenvisualisierung</text>
+                    </a>
+                    <a href="skills/detail.html?skill=accessibility-content-design&amp;category=product-design" class="graph__node graph__node--skill drift drift--d" data-cluster="product-design">
+                      <circle cx="410" cy="500" r="5" class="graph__dot"/>
+                      <text lang="en" x="422" y="504" text-anchor="start" class="graph__label graph__label--skill">Accessibility &amp; content design</text>
+                      <text lang="nl" x="422" y="504" text-anchor="start" class="graph__label graph__label--skill">Toegankelijkheid &amp; content design</text>
+                      <text lang="de" x="422" y="504" text-anchor="start" class="graph__label graph__label--skill">Barrierefreiheit &amp; Content Design</text>
+                    </a>
+                    <a href="skills/detail.html?skill=vibe-coding&amp;category=product-design" class="graph__node graph__node--skill drift drift--e" data-cluster="product-design">
+                      <circle cx="1110" cy="475" r="5" class="graph__dot"/>
+                      <text lang="en" x="1098" y="479" text-anchor="end" class="graph__label graph__label--skill">Vibe coding</text>
+                      <text lang="nl" x="1098" y="479" text-anchor="end" class="graph__label graph__label--skill">Vibe coding</text>
+                      <text lang="de" x="1098" y="479" text-anchor="end" class="graph__label graph__label--skill">Vibe Coding</text>
+                    </a>
+                    <a href="skills/detail.html?skill=process-design&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--e" data-cluster="strategy-service-design">
+                      <circle cx="95" cy="510" r="5" class="graph__dot"/>
+                      <text lang="en" x="107" y="514" text-anchor="start" class="graph__label graph__label--skill">Process design</text>
+                      <text lang="nl" x="107" y="514" text-anchor="start" class="graph__label graph__label--skill">Procesontwerp</text>
+                      <text lang="de" x="107" y="514" text-anchor="start" class="graph__label graph__label--skill">Prozess-Design</text>
+                    </a>
+                    <a href="skills/detail.html?skill=employee-experience&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--f" data-cluster="strategy-service-design">
+                      <circle cx="810" cy="95" r="5" class="graph__dot"/>
+                      <text lang="en" x="822" y="99" text-anchor="start" class="graph__label graph__label--skill">Employee experience</text>
+                      <text lang="nl" x="822" y="99" text-anchor="start" class="graph__label graph__label--skill">Employee experience</text>
+                      <text lang="de" x="822" y="99" text-anchor="start" class="graph__label graph__label--skill">Employee Experience</text>
+                    </a>
+                    <a href="skills/detail.html?skill=service-blueprints&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--a" data-cluster="strategy-service-design">
+                      <circle cx="285" cy="630" r="5" class="graph__dot"/>
+                      <text lang="en" x="285" y="652" text-anchor="middle" class="graph__label graph__label--skill">Service blueprints</text>
+                      <text lang="nl" x="285" y="652" text-anchor="middle" class="graph__label graph__label--skill">Service blueprints</text>
+                      <text lang="de" x="285" y="652" text-anchor="middle" class="graph__label graph__label--skill">Service Blueprints</text>
+                    </a>
+                    <a href="skills/detail.html?skill=problem-framing&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--b" data-cluster="strategy-service-design">
+                      <circle cx="1055" cy="665" r="5" class="graph__dot"/>
+                      <text lang="en" x="1043" y="669" text-anchor="end" class="graph__label graph__label--skill">Problem framing</text>
+                      <text lang="nl" x="1043" y="669" text-anchor="end" class="graph__label graph__label--skill">Problem framing</text>
+                      <text lang="de" x="1043" y="669" text-anchor="end" class="graph__label graph__label--skill">Problem Framing</text>
+                    </a>
+                    <a href="skills/detail.html?skill=roadmaps-user-profiling&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--c" data-cluster="strategy-service-design">
+                      <circle cx="720" cy="345" r="5" class="graph__dot"/>
+                      <text lang="en" x="732" y="349" text-anchor="start" class="graph__label graph__label--skill">Roadmaps &amp; user profiling</text>
+                      <text lang="nl" x="732" y="349" text-anchor="start" class="graph__label graph__label--skill">Roadmaps &amp; user profiling</text>
+                      <text lang="de" x="732" y="349" text-anchor="start" class="graph__label graph__label--skill">Roadmaps &amp; User Profiling</text>
+                    </a>
+                    <a href="skills/detail.html?skill=design-thinking&amp;category=strategy-service-design" class="graph__node graph__node--skill drift drift--d" data-cluster="strategy-service-design">
+                      <circle cx="370" cy="120" r="5" class="graph__dot"/>
+                      <text lang="en" x="382" y="124" text-anchor="start" class="graph__label graph__label--skill">Design Thinking</text>
+                      <text lang="nl" x="382" y="124" text-anchor="start" class="graph__label graph__label--skill">Design Thinking</text>
+                      <text lang="de" x="382" y="124" text-anchor="start" class="graph__label graph__label--skill">Design Thinking</text>
+                    </a>
+                    <a href="skills/detail.html?skill=workshop-facilitation&amp;category=facilitation-tools" class="graph__node graph__node--skill drift drift--d" data-cluster="facilitation-tools">
+                      <circle cx="340" cy="440" r="5" class="graph__dot"/>
+                      <text lang="en" x="352" y="444" text-anchor="start" class="graph__label graph__label--skill">Workshop facilitation</text>
+                      <text lang="nl" x="352" y="444" text-anchor="start" class="graph__label graph__label--skill">Workshopfacilitatie</text>
+                      <text lang="de" x="352" y="444" text-anchor="start" class="graph__label graph__label--skill">Workshop-Moderation</text>
+                    </a>
+                    <a href="skills/detail.html?skill=prototyping-tools&amp;category=facilitation-tools" class="graph__node graph__node--skill drift drift--e" data-cluster="facilitation-tools">
+                      <circle cx="1010" cy="525" r="5" class="graph__dot"/>
+                      <text lang="en" x="998" y="529" text-anchor="end" class="graph__label graph__label--skill">Figma &amp; Axure RP</text>
+                      <text lang="nl" x="998" y="529" text-anchor="end" class="graph__label graph__label--skill">Figma &amp; Axure RP</text>
+                      <text lang="de" x="998" y="529" text-anchor="end" class="graph__label graph__label--skill">Figma &amp; Axure RP</text>
+                    </a>
+                    <a href="skills/detail.html?skill=adobe-suite&amp;category=facilitation-tools" class="graph__node graph__node--skill drift drift--f" data-cluster="facilitation-tools">
+                      <circle cx="870" cy="690" r="5" class="graph__dot"/>
+                      <text lang="en" x="870" y="672" text-anchor="middle" class="graph__label graph__label--skill">Adobe Suite</text>
+                      <text lang="nl" x="870" y="672" text-anchor="middle" class="graph__label graph__label--skill">Adobe Suite</text>
+                      <text lang="de" x="870" y="672" text-anchor="middle" class="graph__label graph__label--skill">Adobe Suite</text>
+                    </a>
+                    <a href="skills/detail.html?skill=ms-office&amp;category=facilitation-tools" class="graph__node graph__node--skill drift drift--a" data-cluster="facilitation-tools">
+                      <circle cx="520" cy="700" r="5" class="graph__dot"/>
+                      <text lang="en" x="520" y="685" text-anchor="middle" class="graph__label graph__label--skill">MS Office</text>
+                      <text lang="nl" x="520" y="685" text-anchor="middle" class="graph__label graph__label--skill">MS Office</text>
+                      <text lang="de" x="520" y="685" text-anchor="middle" class="graph__label graph__label--skill">MS Office</text>
+                    </a>
+                    <a href="skills/languages.html" class="graph__node graph__node--skill drift drift--b" data-cluster="facilitation-tools">
+                      <circle cx="600" cy="140" r="5" class="graph__dot"/>
+                      <text lang="en" x="612" y="144" text-anchor="start" class="graph__label graph__label--skill">Languages</text>
+                      <text lang="nl" x="612" y="144" text-anchor="start" class="graph__label graph__label--skill">Talen</text>
+                      <text lang="de" x="612" y="144" text-anchor="start" class="graph__label graph__label--skill">Sprachen</text>
+                    </a>
+                    <a href="skills/detail.html?skill=user-research&amp;category=user-research" class="graph__node graph__node--hub drift drift--c" data-cluster="user-research">
+                      <circle cx="220" cy="380" r="34" class="graph__hub-hit"/>
+                      <circle cx="220" cy="380" r="14" class="graph__dot"/>
+                      <text lang="en" x="220" y="422" text-anchor="middle" class="graph__label graph__label--hub">User Research</text>
+                      <text lang="nl" x="220" y="422" text-anchor="middle" class="graph__label graph__label--hub">Gebruikersonderzoek</text>
+                      <text lang="de" x="220" y="422" text-anchor="middle" class="graph__label graph__label--hub">User Research</text>
+                    </a>
+                    <a href="skills/detail.html?skill=product-design&amp;category=product-design" class="graph__node graph__node--hub drift drift--d" data-cluster="product-design">
+                      <circle cx="990" cy="370" r="34" class="graph__hub-hit"/>
+                      <circle cx="990" cy="370" r="14" class="graph__dot"/>
+                      <text lang="en" x="990" y="412" text-anchor="middle" class="graph__label graph__label--hub">Product Design</text>
+                      <text lang="nl" x="990" y="412" text-anchor="middle" class="graph__label graph__label--hub">Product Design</text>
+                      <text lang="de" x="990" y="412" text-anchor="middle" class="graph__label graph__label--hub">Product Design</text>
+                    </a>
+                    <a href="skills/detail.html?skill=strategy-service-design&amp;category=strategy-service-design" class="graph__node graph__node--hub drift drift--e" data-cluster="strategy-service-design">
+                      <circle cx="500" cy="200" r="34" class="graph__hub-hit"/>
+                      <circle cx="500" cy="200" r="14" class="graph__dot"/>
+                      <text lang="en" x="500" y="242" text-anchor="middle" class="graph__label graph__label--hub">Strategy &amp; Service Design</text>
+                      <text lang="nl" x="500" y="242" text-anchor="middle" class="graph__label graph__label--hub">Strategie &amp; Service Design</text>
+                      <text lang="de" x="500" y="242" text-anchor="middle" class="graph__label graph__label--hub">Strategie &amp; Service Design</text>
+                    </a>
+                    <a href="skills/detail.html?skill=facilitation-tools&amp;category=facilitation-tools" class="graph__node graph__node--hub drift drift--f" data-cluster="facilitation-tools">
+                      <circle cx="680" cy="580" r="34" class="graph__hub-hit"/>
+                      <circle cx="680" cy="580" r="14" class="graph__dot"/>
+                      <text lang="en" x="680" y="622" text-anchor="middle" class="graph__label graph__label--hub">Facilitation &amp; Tools</text>
+                      <text lang="nl" x="680" y="622" text-anchor="middle" class="graph__label graph__label--hub">Facilitatie &amp; tools</text>
+                      <text lang="de" x="680" y="622" text-anchor="middle" class="graph__label graph__label--hub">Facilitation &amp; Tools</text>
+                    </a>
+                  </g>
+                </svg>
+                <p class="skills-graph__hint">
+                    <span lang="en">Hover a category to light up its constellation &middot; click any dot for details</span>
+                    <span lang="nl">Hover over een categorie om het sterrenbeeld op te lichten &middot; klik op een punt voor details</span>
+                    <span lang="de">Hover &uuml;ber eine Kategorie, um ihr Sternbild aufleuchten zu lassen &middot; klick auf einen Punkt f&uuml;r Details</span>
+                </p>
+            </div>
+
+            <!-- Mobile fallback: skill list -->
+            <div class="skills-list">
+                <div class="skill-category fade-in">
+                    <h3 class="skill-category__title">
+                        <span lang="en">User Research</span>
+                        <span lang="nl">Gebruikersonderzoek</span>
+                        <span lang="de">User Research</span>
+                    </h3>
+                    <ul class="skill-category__list">
+                        <li><a href="skills/detail.html?skill=qualitative-research&amp;category=user-research"><span lang="en">Qualitative research</span><span lang="nl">Kwalitatief onderzoek</span><span lang="de">Qualitative Forschung</span></a></li>
+                        <li><a href="skills/detail.html?skill=usability-testing&amp;category=user-research"><span lang="en">Usability testing</span><span lang="nl">Usability testing</span><span lang="de">Usability-Tests</span></a></li>
+                        <li><a href="skills/detail.html?skill=observation-synthesis&amp;category=user-research"><span lang="en">Observation &amp; synthesis</span><span lang="nl">Observatie &amp; synthese</span><span lang="de">Beobachtung &amp; Synthese</span></a></li>
+                        <li><a href="skills/detail.html?skill=research-ops&amp;category=user-research">ResearchOps</a></li>
+                        <li><a href="skills/detail.html?skill=analysis-presentation&amp;category=user-research"><span lang="en">Analysis &amp; presentation</span><span lang="nl">Analyse &amp; presentatie</span><span lang="de">Analyse &amp; Pr&auml;sentation</span></a></li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3 class="skill-category__title">
+                        <span lang="en">Product Design</span>
+                        <span lang="nl">Product Design</span>
+                        <span lang="de">Product Design</span>
+                    </h3>
+                    <ul class="skill-category__list">
+                        <li><a href="skills/detail.html?skill=ideation-user-flows&amp;category=product-design"><span lang="en">Ideation &amp; user flows</span><span lang="nl">Ideatie &amp; user flows</span><span lang="de">Ideation &amp; User Flows</span></a></li>
+                        <li><a href="skills/detail.html?skill=interaction-design&amp;category=product-design"><span lang="en">Interaction design</span><span lang="nl">Interactieontwerp</span><span lang="de">Interaction Design</span></a></li>
+                        <li><a href="skills/detail.html?skill=prototyping&amp;category=product-design">Prototyping</a></li>
+                        <li><a href="skills/detail.html?skill=data-visualisation&amp;category=product-design"><span lang="en">Data visualisation</span><span lang="nl">Datavisualisatie</span><span lang="de">Datenvisualisierung</span></a></li>
+                        <li><a href="skills/detail.html?skill=accessibility-content-design&amp;category=product-design"><span lang="en">Accessibility &amp; content design</span><span lang="nl">Toegankelijkheid &amp; content design</span><span lang="de">Barrierefreiheit &amp; Content Design</span></a></li>
+                        <li><a href="skills/detail.html?skill=vibe-coding&amp;category=product-design"><span lang="en">Vibe coding</span><span lang="nl">Vibe coding</span><span lang="de">Vibe Coding</span></a></li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3 class="skill-category__title">
+                        <span lang="en">Strategy &amp; Service Design</span>
+                        <span lang="nl">Strategie &amp; Service Design</span>
+                        <span lang="de">Strategie &amp; Service Design</span>
+                    </h3>
+                    <ul class="skill-category__list">
+                        <li><a href="skills/detail.html?skill=process-design&amp;category=strategy-service-design"><span lang="en">Process design</span><span lang="nl">Procesontwerp</span><span lang="de">Prozess-Design</span></a></li>
+                        <li><a href="skills/detail.html?skill=employee-experience&amp;category=strategy-service-design"><span lang="en">Employee experience</span><span lang="nl">Employee experience</span><span lang="de">Employee Experience</span></a></li>
+                        <li><a href="skills/detail.html?skill=service-blueprints&amp;category=strategy-service-design">Service blueprints</a></li>
+                        <li><a href="skills/detail.html?skill=problem-framing&amp;category=strategy-service-design">Problem framing</a></li>
+                        <li><a href="skills/detail.html?skill=roadmaps-user-profiling&amp;category=strategy-service-design"><span lang="en">Roadmaps &amp; user profiling</span><span lang="nl">Roadmaps &amp; user profiling</span><span lang="de">Roadmaps &amp; User Profiling</span></a></li>
+                        <li><a href="skills/detail.html?skill=design-thinking&amp;category=strategy-service-design">Design Thinking</a></li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3 class="skill-category__title">
+                        <span lang="en">Facilitation &amp; Tools</span>
+                        <span lang="nl">Facilitatie &amp; tools</span>
+                        <span lang="de">Facilitation &amp; Tools</span>
+                    </h3>
+                    <ul class="skill-category__list">
+                        <li><a href="skills/detail.html?skill=workshop-facilitation&amp;category=facilitation-tools"><span lang="en">Workshop facilitation</span><span lang="nl">Workshopfacilitatie</span><span lang="de">Workshop-Moderation</span></a></li>
+                        <li><a href="skills/detail.html?skill=prototyping-tools&amp;category=facilitation-tools">Figma &amp; Axure RP</a></li>
+                        <li><a href="skills/detail.html?skill=adobe-suite&amp;category=facilitation-tools">Adobe Suite</a></li>
+                        <li><a href="skills/detail.html?skill=ms-office&amp;category=facilitation-tools">MS Office</a></li>
+                        <li><a href="skills/languages.html"><span lang="en">Languages</span><span lang="nl">Talen</span><span lang="de">Sprachen</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label fade-in">
+                    <span lang="en">Testimonials</span><span lang="nl">Referenties</span><span lang="de">Referenzen</span>
+                </span>
+                <h2 class="section__title fade-in">
+                    <span lang="en">What others <span class="accent">say</span></span>
+                    <span lang="nl">Wat anderen <span class="accent">zeggen</span></span>
+                    <span lang="de">Was andere <span class="accent">sagen</span></span>
+                </h2>
+            </div>
+            <p class="testimonials__meta fade-in">
+                <span lang="en">What others say</span>
+                <span lang="nl">Wat anderen zeggen</span>
+                <span lang="de">Was andere sagen</span>
+            </p>
+            <div class="testimonials__grid">
+                <blockquote class="testimonial fade-in">
+                    <div class="testimonial__stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial__text">
+                        <span lang="en">&ldquo;Real added value for both ITS and the faculties. A strong foundation for follow-up steps &mdash; identifying bottlenecks and harmonising processes. For this project specifically, solid preparation for the tender process.&rdquo;</span>
+                        <span lang="nl">&bdquo;Mooie toegevoegde waarde zowel voor ITS als voor de faculteiten. Biedt een mooie basis voor vervolgstappen om knelpunten te identificeren en processen te harmoniseren. Specifiek voor deze opdracht een goede voorbereiding op de aanbestedingstrajecten.&rdquo;</span>
+                        <span lang="de">&bdquo;Echter Mehrwert sowohl f&uuml;r ITS als auch f&uuml;r die Fakult&auml;ten. Eine gute Basis f&uuml;r Folgeschritte &mdash; Engp&auml;sse identifizieren und Prozesse harmonisieren. Speziell f&uuml;r diesen Auftrag eine gute Vorbereitung auf das Ausschreibungsverfahren.&ldquo;</span>
+                    </p>
+                    <footer class="testimonial__author">
+                        <div class="testimonial__avatar">PM</div>
+                        <div>
+                            <cite class="testimonial__name">
+                                <span lang="en">Project Manager</span>
+                                <span lang="nl">Projectmanager</span>
+                                <span lang="de">Projektmanager</span>
+                            </cite>
+                            <span class="testimonial__role">
+                                <span lang="en">Utrecht University (UBD) &middot; tender preparation</span>
+                                <span lang="nl">Universiteit Utrecht (UBD) &middot; aanbestedingstraject</span>
+                                <span lang="de">Universit&auml;t Utrecht (UBD) &middot; Ausschreibungsvorbereitung</span>
+                            </span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial fade-in">
+                    <div class="testimonial__stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial__text">
+                        <span lang="en">&ldquo;Great work. It gives users of applications insight into the added value of their work, into the customer perspective, and helps them make configuration choices.&rdquo;</span>
+                        <span lang="nl">&bdquo;Goed werk! En geeft gebruikers (van applicaties) inzicht in de toegevoegde waarde van hun werk, het klantperspectief, en helpt bij het maken van (inrichtings)keuzes.&rdquo;</span>
+                        <span lang="de">&bdquo;Gute Arbeit. Gibt Nutzenden von Anwendungen Einblick in den Mehrwert ihrer Arbeit, in die Kundenperspektive und unterst&uuml;tzt sie bei (Einrichtungs-)Entscheidungen.&ldquo;</span>
+                    </p>
+                    <footer class="testimonial__author">
+                        <div class="testimonial__avatar">PM</div>
+                        <div>
+                            <cite class="testimonial__name">
+                                <span lang="en">Project Manager</span>
+                                <span lang="nl">Projectmanager</span>
+                                <span lang="de">Projektmanager</span>
+                            </cite>
+                            <span class="testimonial__role">
+                                <span lang="en">Utrecht University (UBD)</span>
+                                <span lang="nl">Universiteit Utrecht (UBD)</span>
+                                <span lang="de">Universit&auml;t Utrecht (UBD)</span>
+                            </span>
+                        </div>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="testimonial fade-in">
+                    <div class="testimonial__stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="testimonial__text">
+                        <span lang="en">&ldquo;It was a positive experience, and it delivered a lot more than if we had set it up ourselves. A lot was produced and the process was well communicated throughout.&rdquo;</span>
+                        <span lang="nl">&bdquo;Het was voor mij een positieve ervaring, en het heeft ons een stuk meer opgeleverd dan als we zelf iets hadden opgetuigd. Er is veel opgeleverd en goed gecommuniceerd over het proces en wat we konden verwachten.&rdquo;</span>
+                        <span lang="de">&bdquo;Es war eine positive Erfahrung und hat uns deutlich mehr gebracht, als wenn wir selbst etwas aufgezogen h&auml;tten. Es wurde viel geliefert und der Prozess transparent kommuniziert.&ldquo;</span>
+                    </p>
+                    <footer class="testimonial__author">
+                        <div class="testimonial__avatar">KM</div>
+                        <div>
+                            <cite class="testimonial__name">
+                                <span lang="en">Chain Manager Digital Assessment</span>
+                                <span lang="nl">Ketenmanager Digitaal Toetsen</span>
+                                <span lang="de">Ketenmanager Digitale Pr&uuml;fungen</span>
+                            </cite>
+                            <span class="testimonial__role">
+                                <span lang="en">Utrecht University (UBD)</span>
+                                <span lang="nl">Universiteit Utrecht (UBD)</span>
+                                <span lang="de">Universit&auml;t Utrecht (UBD)</span>
+                            </span>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label fade-in">Contact</span>
+                <h2 class="section__title fade-in">
+                    <span lang="en">Let&rsquo;s <span class="accent">talk</span></span>
+                    <span lang="nl">Laten we <span class="accent">praten</span></span>
+                    <span lang="de">Lass uns <span class="accent">reden</span></span>
+                </h2>
+                <p class="section__subtitle fade-in">
+                    <span lang="en">Want to get in contact? Drop me an email or find me on social media.</span>
+                    <span lang="nl">Contact opnemen? Stuur me een e-mail of vind me op social media.</span>
+                    <span lang="de">Kontakt aufnehmen? Schreib mir eine E-Mail oder finde mich auf Social Media.</span>
+                </p>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info fade-in">
+                    <div class="contact__socials">
+                        <a href="mailto:linmodinger@gmail.com" class="contact__social">
+                            <span class="contact__social-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                                    <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                                    <path d="M3 6.5l9 6.5 9-6.5"/>
+                                </svg>
+                            </span>
+                            <span class="contact__social-name">linmodinger@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/linmodinger" target="_blank" rel="noopener" class="contact__social">
+                            <span class="contact__social-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </span>
+                            <span class="contact__social-name">LinkedIn</span>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener" class="contact__social">
+                            <span class="contact__social-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                                    <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+                                    <circle cx="12" cy="12" r="4.2"/>
+                                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                                </svg>
+                            </span>
+                            <span class="contact__social-name">Instagram</span>
+                        </a>
+                        <div class="contact__social contact__social--static">
+                            <span class="contact__social-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+                                    <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                                </svg>
+                            </span>
+                            <span class="contact__social-name">
+                                <span lang="en">Utrecht, The Netherlands</span>
+                                <span lang="nl">Utrecht, Nederland</span>
+                                <span lang="de">Utrecht, Niederlande</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="#" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+            <div class="footer__links">
+                <a href="https://www.linkedin.com/in/linmodinger" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20">
+                        <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+                        <circle cx="12" cy="12" r="4.2"/>
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SVG Clip Paths for organic shapes -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <clipPath id="hero-blob" clipPathUnits="objectBoundingBox">
+                <path d="M0.42,0.01 C0.62,-0.01,0.82,0.04,0.92,0.15 C0.99,0.26,1.0,0.4,0.98,0.55 C0.96,0.68,0.93,0.8,0.82,0.9 C0.7,0.98,0.55,1.01,0.4,0.99 C0.26,0.97,0.14,0.92,0.07,0.8 C0.01,0.68,-0.01,0.52,0.02,0.38 C0.05,0.22,0.12,0.1,0.24,0.04 C0.32,0.01,0.36,0.02,0.42,0.01Z" />
+            </clipPath>
+            <clipPath id="about-blob" clipPathUnits="objectBoundingBox">
+                <path d="M0.48,0.02 C0.68,0.0,0.88,0.08,0.95,0.22 C1.01,0.36,0.98,0.52,0.94,0.67 C0.9,0.8,0.78,0.92,0.62,0.98 C0.48,1.02,0.32,1.0,0.18,0.93 C0.06,0.85,0.0,0.72,0.01,0.56 C0.02,0.4,0.06,0.26,0.14,0.15 C0.23,0.05,0.35,0.03,0.48,0.02Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js?v=4"></script>
+</body>
+</html>

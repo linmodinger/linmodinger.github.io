@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital assessment — Lecturer Journey | Lin M&ouml;dinger</title>
+    <meta name="description" content="Case study: service design research on the digital assessment chain process at Utrecht University.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/case-study.css">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="case-study">
+
+        <header class="case-study__hero">
+            <div class="cs-container">
+                <a href="../index.html#projects" class="case-study__back">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span lang="en">Back to projects</span><span lang="nl">Terug naar projecten</span><span lang="de">Zur&uuml;ck zu den Projekten</span>
+                </a>
+                <p class="case-study__eyebrow">Case study &mdash; 2025</p>
+                <h1 class="case-study__title">
+                    <span lang="en">Digital assessment &mdash; <span class="accent">Lecturer Journey</span></span>
+                    <span lang="nl">Digitaal toetsen &mdash; <span class="accent">Docent Journey</span></span>
+                    <span lang="de">Digitale Pr&uuml;fungen &mdash; <span class="accent">Dozenten-Journey</span></span>
+                </h1>
+                <p class="case-study__lede">
+                    <span lang="en">Service design research on Utrecht University&rsquo;s digital assessment chain process &mdash; from the lecturer&rsquo;s perspective, across seven faculties and IT support.</span>
+                    <span lang="nl">Service design onderzoek naar het digitale toetsketenproces van Utrecht University &mdash; vanuit het perspectief van de docent, over zeven faculteiten en IT-support heen.</span>
+                    <span lang="de">Service-Design-Research zum digitalen Pr&uuml;fungs-Kettenprozess der Universit&auml;t Utrecht &mdash; aus Sicht der Dozierenden, &uuml;ber sieben Fakult&auml;ten und den IT-Support hinweg.</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- 01 Context -->
+        <section id="context">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">01</span>
+                        <span class="cs-section-head__label">
+                            <span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span>
+                        </span>
+                    </div>
+                    <h2><span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span></h2>
+                </header>
+
+                <div lang="en">
+                    <p>Utrecht University is preparing a tender for new assessment software. A clear overview of the digital assessment chain process per faculty was missing &mdash; making it hard to assess the impact of decisions, and leaving automation or improvement opportunities untapped.</p>
+                    <p>This study was set up to map the <em>lecturer journey</em>: what do lecturers, key users and IT support actually do, where does it hurt, and which requirements need to enter the tender?</p>
+                </div>
+                <div lang="nl">
+                    <p>Utrecht University bereidt de aanbesteding voor van nieuwe toetssoftware. Vooraf ontbrak een helder overzicht van hoe het digitale toetsketenproces per faculteit loopt &mdash; waardoor impact van beslissingen lastig in te schatten is en kansen voor automatisering of verbetering onbenut blijven.</p>
+                    <p>Dit onderzoek is opgezet om de <em>Docent Journey</em> in kaart te brengen: wat doen docenten, key-users en IT-support, waar wringt het, en welke requirements moeten mee in de aanbesteding?</p>
+                </div>
+                <div lang="de">
+                    <p>Die Universit&auml;t Utrecht bereitet die Ausschreibung neuer Pr&uuml;fungssoftware vor. Bislang fehlte ein klarer &Uuml;berblick dar&uuml;ber, wie der digitale Pr&uuml;fungs-Kettenprozess pro Fakult&auml;t verl&auml;uft &mdash; wodurch die Auswirkungen von Entscheidungen schwer einzusch&auml;tzen sind und Chancen f&uuml;r Automatisierung und Verbesserung ungenutzt bleiben.</p>
+                    <p>Dieses Projekt wurde aufgesetzt, um die <em>Dozenten-Journey</em> zu kartieren: Was tun Dozierende, Key-User und IT-Support wirklich, wo hakt es und welche Anforderungen m&uuml;ssen in die Ausschreibung?</p>
+                </div>
+
+                <dl class="cs-meta">
+                    <dt><span lang="en">Client</span><span lang="nl">Opdrachtgever</span><span lang="de">Auftraggeber</span></dt>
+                    <dd>Utrecht University &mdash; TQS (Test &amp; Quality Services)</dd>
+                    <dt><span lang="en">Scope</span><span lang="nl">Scope</span><span lang="de">Scope</span></dt>
+                    <dd>
+                        <span lang="en">Digital assessment chain process (lecturer journey) across 7 faculties + IT support</span>
+                        <span lang="nl">Digitaal toetsketenproces (Docent Journey) over 7 faculteiten + IT-support</span>
+                        <span lang="de">Digitaler Pr&uuml;fungs-Kettenprozess (Dozenten-Journey) &uuml;ber 7 Fakult&auml;ten + IT-Support</span>
+                    </dd>
+                    <dt><span lang="en">Methods</span><span lang="nl">Methoden</span><span lang="de">Methoden</span></dt>
+                    <dd>
+                        <span lang="en">8 workshops, service blueprints</span>
+                        <span lang="nl">8 workshops, Service Blueprints</span>
+                        <span lang="de">8 Workshops, Service Blueprints</span>
+                    </dd>
+                    <dt><span lang="en">Date</span><span lang="nl">Datum</span><span lang="de">Datum</span></dt>
+                    <dd>
+                        <span lang="en">April 2025</span>
+                        <span lang="nl">April 2025</span>
+                        <span lang="de">April 2025</span>
+                    </dd>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 02 Research -->
+        <section id="onderzoek">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">02</span>
+                        <span class="cs-section-head__label">Research</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Research &amp; approach</span>
+                        <span lang="nl">Onderzoek &amp; opzet</span>
+                        <span lang="de">Research &amp; Vorgehen</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>Eight workshops with seven faculties (Science, Geo, Humanities, Law/Economics/Governance, Social Sciences, Veterinary Medicine, University College) and IT support. For each faculty a service blueprint was built from the lecturer&rsquo;s perspective: what happens before, during and after the exam &mdash; and which roles, systems and handoffs sit behind that.</p>
+                    <p><strong>Research questions:</strong></p>
+                    <ul>
+                        <li>What does the digital assessment process actually look like per faculty?</li>
+                        <li>Where are bottlenecks, opportunities for improvement or automation?</li>
+                        <li>Which commonalities and differences exist between faculties?</li>
+                        <li>Which requirements need to flow into the tender?</li>
+                    </ul>
+                </div>
+
+                <div lang="nl">
+                    <p>Acht workshops met zeven faculteiten (BETA, Geo, GW, REBO, FSW, DGK, UCU) en IT-support. Per faculteit is een service blueprint opgebouwd vanuit het perspectief van de docent: wat gebeurt voor, tijdens en na de toets &mdash; en welke rollen, systemen en overdrachten daarachter schuilgaan.</p>
+                    <p><strong>Onderzoeksvragen:</strong></p>
+                    <ul>
+                        <li>Hoe ziet het digitale toetsproces per faculteit er daadwerkelijk uit?</li>
+                        <li>Waar liggen knelpunten, kansen voor verbetering of automatisering?</li>
+                        <li>Welke overeenkomsten en verschillen zijn er tussen faculteiten?</li>
+                        <li>Welke requirements moeten meegenomen worden in de aanbesteding?</li>
+                    </ul>
+                </div>
+
+                <div lang="de">
+                    <p>Acht Workshops mit sieben Fakult&auml;ten (Naturwissenschaften, Geowissenschaften, Geisteswissenschaften, Recht/Wirtschaft/Governance, Sozialwissenschaften, Veterin&auml;rmedizin, University College) und dem IT-Support. F&uuml;r jede Fakult&auml;t wurde eine Service Blueprint aus Sicht der Dozierenden aufgebaut: was passiert vor, w&auml;hrend und nach der Pr&uuml;fung &mdash; und welche Rollen, Systeme und &Uuml;bergaben dahinter stecken.</p>
+                    <p><strong>Forschungsfragen:</strong></p>
+                    <ul>
+                        <li>Wie sieht der digitale Pr&uuml;fungsprozess pro Fakult&auml;t tats&auml;chlich aus?</li>
+                        <li>Wo liegen Engp&auml;sse und Chancen f&uuml;r Verbesserung oder Automatisierung?</li>
+                        <li>Welche Gemeinsamkeiten und Unterschiede gibt es zwischen den Fakult&auml;ten?</li>
+                        <li>Welche Anforderungen m&uuml;ssen in die Ausschreibung einfliessen?</li>
+                    </ul>
+                </div>
+
+                <figure class="cs-artifact cs-artifact--wide">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Service blueprint (overview)</span>
+                        <span lang="nl">Artefact &mdash; Service blueprint (overzicht)</span>
+                        <span lang="de">Artefakt &mdash; Service Blueprint (&Uuml;bersicht)</span>
+                    </div>
+                    <div class="cs-artifact__slot cs-artifact__slot--image">
+                        <img src="../assets/images/artefacts/service-blueprint-overview.png" alt="Service blueprint overview for the digital assessment chain process — swim lanes per role across assessment administration, delivery, marking &amp; feedback and results management">
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Swim-lane blueprint of the full digital assessment chain &mdash; roles, handovers and system touchpoints across assessment administration, delivery, marking and results management.</span>
+                        <span lang="nl">Swim-lane blueprint van de volledige digitale toetsketen &mdash; rollen, overdrachten en systeem-touchpoints over toetsadministratie, afname, nakijken en resultatenverwerking.</span>
+                        <span lang="de">Swim-Lane-Blueprint der gesamten digitalen Pr&uuml;fungskette &mdash; Rollen, &Uuml;bergaben und System-Touchpoints &uuml;ber Pr&uuml;fungsadministration, Durchf&uuml;hrung, Korrektur und Ergebnisverarbeitung.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 03 Findings -->
+        <section id="bevindingen">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">03</span>
+                        <span class="cs-section-head__label">Synthesis</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Findings &amp; synthesis</span>
+                        <span lang="nl">Bevindingen &amp; synthese</span>
+                        <span lang="de">Erkenntnisse &amp; Synthese</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>The blueprints revealed five shared main phases: <strong>planning &amp; scheduling, exam preparation, exam delivery, grading and results processing</strong>. Within those phases there are large differences in role distribution, support and decision authority.</p>
+                    <p>Common thread: the <strong>key-user</strong> carries a lot of responsibility and flexibility, which makes the chain fragile under pressure or staff changes. Shadow admin (mostly in Excel) exists because systems don&rsquo;t connect, and manual data transfer costs time and introduces errors.</p>
+                </div>
+                <div lang="nl">
+                    <p>Uit de blueprints kwamen vijf gedeelde hoofdfasen naar voren: <strong>planning &amp; roostering, toetsvoorbereiding, toetsafname, nakijken en resultaatverwerking</strong>. Binnen die fasen zitten grote verschillen in rolverdeling, ondersteuning en beslissingsmacht.</p>
+                    <p>Rode draad: de <strong>key-user</strong> draagt veel verantwoordelijkheid en flexibiliteit, wat de keten kwetsbaar maakt bij uitval of drukte. Schaduwadministraties (vooral in Excel) bestaan omdat systemen onderling niet koppelen, en handmatige overdracht van gegevens kost tijd en introduceert fouten.</p>
+                </div>
+                <div lang="de">
+                    <p>Aus den Blueprints kristallisierten sich f&uuml;nf gemeinsame Hauptphasen heraus: <strong>Planung &amp; Stundenplan, Pr&uuml;fungsvorbereitung, Pr&uuml;fungsdurchf&uuml;hrung, Korrektur und Ergebnisverarbeitung</strong>. Innerhalb dieser Phasen gibt es grosse Unterschiede in Rollenverteilung, Unterst&uuml;tzung und Entscheidungsbefugnis.</p>
+                    <p>Roter Faden: die <strong>Key-User</strong> tragen viel Verantwortung und Flexibilit&auml;t, was die Kette bei Ausfall oder Belastung anf&auml;llig macht. Schattenadministration (meist in Excel) existiert, weil Systeme nicht miteinander verbunden sind, und manuelle Daten&uuml;bergabe kostet Zeit und erzeugt Fehler.</p>
+                </div>
+
+                <div lang="en">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Issue</th><th>Severity</th><th>Recommendation</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Issue">Key-user carries heavy chain responsibility</td><td data-label="Severity"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Recommendation">Shift tasks and knowledge towards lecturers + checklist per role</td></tr>
+                            <tr><td data-label="Issue">Systems (OSIRIS, TimeEdit, Remindo) don&rsquo;t connect &mdash; manual handover</td><td data-label="Severity"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Recommendation">Automation and system coupling as hard requirement in the tender</td></tr>
+                            <tr><td data-label="Issue">Technical issues during delivery put lecturers under pressure</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">Improve central support during delivery; document IT-support role &amp; availability</td></tr>
+                            <tr><td data-label="Issue">Shadow admin in Excel due to missing overview</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">Dashboard for exam progression (e.g. Power BI) + share best practices between faculties</td></tr>
+                            <tr><td data-label="Issue">Variation in inspection / retake policy creates confusion</td><td data-label="Severity"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Recommendation">Generic process frame with room for faculty exceptions</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div lang="nl">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Issue</th><th>Ernst</th><th>Aanbeveling</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Issue">Key-user draagt zwaarwegende verantwoordelijkheid in de keten</td><td data-label="Ernst"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Aanbeveling">Taken en kennis verschuiven richting docenten + checklist per rol</td></tr>
+                            <tr><td data-label="Issue">Systemen (OSIRIS, TimeEdit, Remindo) koppelen niet &mdash; handmatige overdracht</td><td data-label="Ernst"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Aanbeveling">Automatiseren en koppeling tussen systemen als harde eis in aanbesteding</td></tr>
+                            <tr><td data-label="Issue">Technische issues tijdens afname zetten docenten onder druk</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Centrale ondersteuning tijdens afname verbeteren; rol &amp; inzet IT-support vastleggen</td></tr>
+                            <tr><td data-label="Issue">Schaduwadministratie in Excel door ontbrekend overzicht</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Dashboard voor toetsverloop (bijv. Power BI) + best practices delen tussen faculteiten</td></tr>
+                            <tr><td data-label="Issue">Verschil in inzage- en herkansingsbeleid creëert verwarring</td><td data-label="Ernst"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Aanbeveling">Generiek procesframe met ruimte voor facultaire uitzonderingen</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div lang="de">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Problem</th><th>Schweregrad</th><th>Empfehlung</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Problem">Key-User tr&auml;gt schwere Verantwortung in der Kette</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Empfehlung">Aufgaben und Wissen zu Dozierenden verlagern + Checkliste pro Rolle</td></tr>
+                            <tr><td data-label="Problem">Systeme (OSIRIS, TimeEdit, Remindo) koppeln nicht &mdash; manuelle &Uuml;bergabe</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Empfehlung">Automatisierung und Systemkopplung als harte Anforderung in der Ausschreibung</td></tr>
+                            <tr><td data-label="Problem">Technische Probleme w&auml;hrend der Durchf&uuml;hrung setzen Dozierende unter Druck</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Zentrale Unterst&uuml;tzung w&auml;hrend der Durchf&uuml;hrung verbessern; Rolle &amp; Einsatz IT-Support festlegen</td></tr>
+                            <tr><td data-label="Problem">Schattenadministration in Excel wegen fehlender &Uuml;bersicht</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Dashboard f&uuml;r Pr&uuml;fungsverlauf (z. B. Power BI) + Best Practices zwischen Fakult&auml;ten teilen</td></tr>
+                            <tr><td data-label="Problem">Unterschied in Einsicht- und Wiederholungsregeln schafft Verwirrung</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Empfehlung">Generischer Prozessrahmen mit Raum f&uuml;r fakult&auml;re Ausnahmen</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <blockquote class="cs-quote">
+                    <span lang="en">&ldquo;Where are the bottlenecks, opportunities for improvement and automation?&rdquo;</span>
+                    <span lang="nl">&bdquo;Waar liggen knelpunten, kansen voor verbetering en automatisering?&rdquo;</span>
+                    <span lang="de">&bdquo;Wo liegen die Engp&auml;sse, Chancen f&uuml;r Verbesserung und Automatisierung?&ldquo;</span>
+                    <span class="cs-quote__attr">
+                        <span lang="en">&mdash; Research question, workshop series</span>
+                        <span lang="nl">&mdash; Onderzoeksvraag, workshopreeks</span>
+                        <span lang="de">&mdash; Forschungsfrage, Workshop-Reihe</span>
+                    </span>
+                </blockquote>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Automation opportunities overview</span>
+                        <span lang="nl">Artefact &mdash; Automatiseringskansen overzicht</span>
+                        <span lang="de">Artefakt &mdash; &Uuml;bersicht Automatisierungschancen</span>
+                    </div>
+                    <div class="cs-artifact__slot"><img src="" alt="[IMAGE: automatisering-overzicht.jpg]" hidden><span>[IMAGE: automatisering-overzicht.jpg]</span></div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Overview of automation opportunities across the four main phases (preparation, delivery, grading, inspection &amp; retake).</span>
+                        <span lang="nl">Overzicht van automatiseringskansen binnen de vier hoofdfasen (voorbereiding, afname, beoordeling, inzage &amp; herkansing).</span>
+                        <span lang="de">&Uuml;bersicht der Automatisierungschancen in den vier Hauptphasen (Vorbereitung, Durchf&uuml;hrung, Bewertung, Einsicht &amp; Wiederholung).</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 04 Design -->
+        <section id="ontwerp">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">04</span>
+                        <span class="cs-section-head__label">Design</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Design &amp; chain process</span>
+                        <span lang="nl">Ontwerp &amp; ketenproces</span>
+                        <span lang="de">Design &amp; Kettenprozess</span>
+                    </h2>
+                </header>
+
+                <div lang="en"><p>From the faculty blueprints a <strong>renewed chain process</strong> was proposed: one generic flow with explicit deviation points per faculty. The centre of gravity shifts from the key-user to shared responsibility between lecturer, central support and IT support.</p></div>
+                <div lang="nl"><p>Vanuit de facultaire blueprints is een <strong>vernieuwd ketenproces</strong> voorgesteld: &eacute;&eacute;n generieke flow met expliciete afwijkingspunten per faculteit. Het zwaartepunt verschuift van de key-user naar gedeelde verantwoordelijkheid tussen docent, centrale ondersteuning en IT-support.</p></div>
+                <div lang="de"><p>Aus den Fakult&auml;ts-Blueprints wurde ein <strong>erneuerter Kettenprozess</strong> vorgeschlagen: ein generischer Flow mit expliziten Abweichungspunkten pro Fakult&auml;t. Der Schwerpunkt verschiebt sich von der Key-User-Rolle zu geteilter Verantwortung zwischen Dozierenden, zentraler Unterst&uuml;tzung und IT-Support.</p></div>
+
+                <div class="cs-beforeafter">
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Current</span><span lang="nl">Huidig</span><span lang="de">Aktuell</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: ketenproces-huidig.jpg]" hidden><span>[IMAGE: ketenproces-huidig.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Chain process today varies per faculty &mdash; a lot of manual handover, heavy key-user role.</span>
+                            <span lang="nl">Ketenproces zoals nu per faculteit verschillend &mdash; veel handmatige overdracht, zwaarwegende key-user rol.</span>
+                            <span lang="de">Der Kettenprozess variiert heute pro Fakult&auml;t &mdash; viel manuelle &Uuml;bergabe, schwere Key-User-Rolle.</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Renewed</span><span lang="nl">Vernieuwd</span><span lang="de">Erneuert</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: ketenproces-vernieuwd.jpg]" hidden><span>[IMAGE: ketenproces-vernieuwd.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Generic flow with clear roles, central support and couplings between systems.</span>
+                            <span lang="nl">Generieke flow met duidelijke rollen, centrale ondersteuning en koppelingen tussen systemen.</span>
+                            <span lang="de">Generischer Flow mit klaren Rollen, zentraler Unterst&uuml;tzung und Kopplungen zwischen Systemen.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Service blueprints per faculty</span>
+                        <span lang="nl">Artefact &mdash; Service blueprints per faculteit</span>
+                        <span lang="de">Artefakt &mdash; Service Blueprints pro Fakult&auml;t</span>
+                    </div>
+                    <div class="cs-artifact__gallery">
+                        <div class="cs-artifact__slot">[IMAGE: blueprint-fsw.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: blueprint-dgk.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: blueprint-beta.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: blueprint-it.jpg]</div>
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Four of seven blueprints &mdash; FSW, DGK, BETA and IT. Together they sharpen differences and patterns between faculties.</span>
+                        <span lang="nl">Vier uit zeven blueprints &mdash; FSW, DGK, BETA en IT. Samen maken ze verschillen en patronen tussen faculteiten scherp.</span>
+                        <span lang="de">Vier von sieben Blueprints &mdash; FSW, DGK, BETA und IT. Zusammen sch&auml;rfen sie Unterschiede und Muster zwischen den Fakult&auml;ten.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 05 Impact -->
+        <section id="impact">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">05</span>
+                        <span class="cs-section-head__label">Impact</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Impact &amp; handover</span>
+                        <span lang="nl">Impact &amp; overdracht</span>
+                        <span lang="de">Impact &amp; &Uuml;bergabe</span>
+                    </h2>
+                </header>
+
+                <div class="cs-metrics">
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">7</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Faculties mapped</span>
+                            <span lang="nl">Faculteiten in beeld gebracht</span>
+                            <span lang="de">Fakult&auml;ten kartiert</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">8</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Workshops captured</span>
+                            <span lang="nl">Workshops in kaart gebracht</span>
+                            <span lang="de">Workshops erfasst</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">5</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Shared main phases identified</span>
+                            <span lang="nl">Gedeelde hoofdfasen ge&iuml;dentificeerd</span>
+                            <span lang="de">Gemeinsame Hauptphasen identifiziert</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">100%</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Of requirements adopted in tender documentation</span>
+                            <span lang="nl">Van requirements overgenomen in aanbestedingsdocumentatie</span>
+                            <span lang="de">Der Anforderungen in die Ausschreibungsunterlagen &uuml;bernommen</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div lang="en"><p>Requirements were structured with the <strong>MoSCoW method</strong> (Must / Should / Could / Won&rsquo;t have) and connected to tender documentation. In addition, &ldquo;How might we&hellip;?&rdquo; questions were formulated as a starting point for follow-up research: centralising the request flow, communication, and role distribution around exam input.</p></div>
+                <div lang="nl"><p>Requirements zijn geordend volgens de <strong>MoSCoW-methode</strong> (Must / Should / Could / Won&rsquo;t have) en gekoppeld aan de aanbestedingsdocumentatie. Daarnaast zijn &ldquo;Hoe kunnen we&hellip;?&rdquo;-vragen geformuleerd als startpunt voor vervolgonderzoek: centralisatie van de aanvraag, communicatie en rolverdeling bij toetsinvoer.</p></div>
+                <div lang="de"><p>Die Anforderungen wurden nach der <strong>MoSCoW-Methode</strong> (Must / Should / Could / Won&rsquo;t have) strukturiert und mit der Ausschreibungsdokumentation verkn&uuml;pft. Zus&auml;tzlich wurden &bdquo;Wie k&ouml;nnten wir&hellip;?&ldquo;-Fragen formuliert als Ausgangspunkt f&uuml;r Folgeforschung: Zentralisierung der Beantragung, Kommunikation und Rollenverteilung bei der Pr&uuml;fungseingabe.</p></div>
+            </div>
+        </section>
+
+        <!-- 06 Reflection -->
+        <section id="reflectie">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">06</span>
+                        <span class="cs-section-head__label">Reflection</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Reflection</span>
+                        <span lang="nl">Reflectie</span>
+                        <span lang="de">Reflexion</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p><strong>What went well:</strong> the service blueprint approach made abstract policy (one assessment process) and concrete practice (the reality per faculty) discussable at the same time. Workshops gave every faculty a voice, which built support for recommendations.</p>
+                    <p><strong>What was difficult:</strong> distilling one generic process from seven diverse blueprints required constant balancing between standardisation and faculty autonomy. Standardising too fast would misrepresent reality; too little standardisation would add no value to the tender.</p>
+                    <p><strong>What this project changed:</strong> <span class="cs-todo">[Lin fills in]</span>.</p>
+                    <p class="accent">This project shows how service design and research rigour together support strategic decisions &mdash; not by simplifying quickly, but by mapping complexity honestly.</p>
+                </div>
+
+                <div lang="nl">
+                    <p><strong>Wat goed ging:</strong> de service-blueprint-aanpak maakte abstract beleid (&eacute;&eacute;n toetsproces) en concrete praktijk (de realiteit per faculteit) tegelijkertijd bespreekbaar. In workshops kreeg elke faculteit stem, wat draagvlak voor de aanbevelingen cre&euml;erde.</p>
+                    <p><strong>Wat lastig was:</strong> het destilleren van &eacute;&eacute;n generiek proces uit zeven diverse blueprints vroeg constante afweging tussen standaardisatie en facultaire autonomie. Te snel standaardiseren zou de realiteit geweld aandoen; te weinig standaardiseren zou geen meerwaarde geven aan de aanbesteding.</p>
+                    <p><strong>Wat dit project veranderde:</strong> <span class="cs-todo">[Lin vult in]</span>.</p>
+                    <p class="accent">Dit project toont hoe service design en onderzoeksrigor samen strategische beslissingen ondersteunen &mdash; niet door snel te vereenvoudigen, maar door de complexiteit eerlijk in kaart te brengen.</p>
+                </div>
+
+                <div lang="de">
+                    <p><strong>Was gut lief:</strong> der Service-Blueprint-Ansatz machte abstrakte Politik (ein Pr&uuml;fungsprozess) und konkrete Praxis (die Realit&auml;t pro Fakult&auml;t) gleichzeitig besprechbar. Die Workshops gaben jeder Fakult&auml;t eine Stimme &mdash; das schuf R&uuml;ckhalt f&uuml;r die Empfehlungen.</p>
+                    <p><strong>Was schwierig war:</strong> aus sieben unterschiedlichen Blueprints einen generischen Prozess zu destillieren, verlangte eine konstante Abw&auml;gung zwischen Standardisierung und Fakult&auml;tsautonomie. Zu schnell standardisieren w&uuml;rde die Realit&auml;t verzerren; zu wenig Standardisierung w&uuml;rde keinen Mehrwert f&uuml;r die Ausschreibung liefern.</p>
+                    <p><strong>Was dieses Projekt ver&auml;ndert hat:</strong> <span class="cs-todo">[Lin erg&auml;nzt]</span>.</p>
+                    <p class="accent">Dieses Projekt zeigt, wie Service Design und Research-Rigoros&auml;t gemeinsam strategische Entscheidungen unterst&uuml;tzen &mdash; nicht durch schnelles Vereinfachen, sondern durch ehrliche Kartierung der Komplexit&auml;t.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cs-next">
+            <div class="cs-container">
+                <h3>
+                    <span lang="en">Next case study</span>
+                    <span lang="nl">Volgende case study</span>
+                    <span lang="de">N&auml;chste Case Study</span>
+                </h3>
+                <p>
+                    <span lang="en">Read about usability research that shaped the ASReview v1.0 release.</span>
+                    <span lang="nl">Lees over usability research dat bijdroeg aan de ASReview v1.0-release.</span>
+                    <span lang="de">Lies &uuml;ber Usability-Research, die den ASReview-v1.0-Release gepr&auml;gt hat.</span>
+                </p>
+                <a href="asreview.html" class="btn btn--primary">
+                    <span lang="en">ASReview &mdash; usability test</span>
+                    <span lang="nl">ASReview &mdash; usability test</span>
+                    <span lang="de">ASReview &mdash; Usability-Test</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

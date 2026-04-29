@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill — Lin M&ouml;dinger</title>
+    <meta name="description" content="Details on a specific UX skill Lin M&ouml;dinger works with.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=10">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        .skill-page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-3xl);
+        }
+
+        .skill-page__back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            margin-bottom: var(--space-lg);
+            transition: color var(--transition);
+        }
+        .skill-page__back:hover { color: var(--color-accent); }
+
+        .skill-page__eyebrow {
+            font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+            font-size: 0.85rem;
+            color: var(--color-accent);
+            letter-spacing: 0.08em;
+            margin-bottom: var(--space-sm);
+            text-transform: uppercase;
+        }
+
+        .skill-page__title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.15;
+            margin-bottom: var(--space-md);
+        }
+
+        .skill-page__body {
+            color: var(--color-text);
+            font-size: 1.05rem;
+            line-height: 1.75;
+        }
+
+        .skill-page__body p + p { margin-top: 1rem; }
+
+        .skill-page__todo {
+            margin-top: var(--space-2xl);
+            padding: var(--space-md);
+            background: var(--color-bg-alt);
+            border-left: 3px solid var(--color-accent);
+            border-radius: var(--radius-md);
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#skills"><span lang="en">Skills</span><span lang="nl">Vaardigheden</span><span lang="de">Skills</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="skill-page">
+        <a href="../index.html#skills" class="skill-page__back">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span lang="en">Back to skills</span><span lang="nl">Terug naar skills</span><span lang="de">Zur&uuml;ck zu den Skills</span>
+        </a>
+
+        <p class="skill-page__eyebrow" id="skill-category">Skill</p>
+        <h1 class="skill-page__title" id="skill-title">&hellip;</h1>
+
+        <div class="skill-page__body" id="skill-body">
+            <p lang="en">Content for this skill is on its way.</p>
+            <p lang="nl">Uitleg over deze skill volgt binnenkort.</p>
+            <p lang="de">Eine ausf&uuml;hrliche Beschreibung zu dieser Skill folgt in K&uuml;rze.</p>
+        </div>
+
+        <p class="skill-page__todo">
+            <span lang="en">Want to hear how this plays out in a real project? <a href="../index.html#contact" style="color: var(--color-accent); text-decoration: underline;">Get in touch</a> &mdash; happy to walk through concrete examples.</span>
+            <span lang="nl">Benieuwd hoe dit in een echt project uitpakt? <a href="../index.html#contact" style="color: var(--color-accent); text-decoration: underline;">Neem contact op</a> &mdash; ik loop graag door concrete voorbeelden.</span>
+            <span lang="de">Willst du sehen, wie das in einem echten Projekt aussieht? <a href="../index.html#contact" style="color: var(--color-accent); text-decoration: underline;">Nimm Kontakt auf</a> &mdash; gern erkl&auml;re ich konkrete Beispiele.</span>
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+    <script>
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const rawSkill = params.get('skill') || '';
+            const rawCategory = params.get('category') || '';
+
+            const titleEl = document.getElementById('skill-title');
+            const catEl = document.getElementById('skill-category');
+
+            const humanise = (slug) => slug
+                .replace(/-/g, ' ')
+                .replace(/\b\w/g, c => c.toUpperCase());
+
+            if (rawSkill) {
+                const readable = humanise(rawSkill);
+                titleEl.textContent = readable;
+                document.title = readable + ' — Lin Mödinger';
+            } else {
+                titleEl.textContent = 'Skill';
+            }
+
+            if (rawCategory) {
+                catEl.textContent = 'Skill — ' + humanise(rawCategory);
+            }
+        })();
+    </script>
+</body>
+</html>

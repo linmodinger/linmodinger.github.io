@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agile Transformation survey — ITS monitoring | Lin M&ouml;dinger</title>
+    <meta name="description" content="Case study: survey monitoring employee experience of the Agile transformation at Utrecht University ITS.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/case-study.css">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="case-study">
+
+        <header class="case-study__hero">
+            <div class="cs-container">
+                <a href="../index.html#projects" class="case-study__back">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span lang="en">Back to projects</span><span lang="nl">Terug naar projecten</span><span lang="de">Zur&uuml;ck zu den Projekten</span>
+                </a>
+                <p class="case-study__eyebrow">Case study &mdash; 2024</p>
+                <h1 class="case-study__title">
+                    <span lang="en">Agile Transformation survey &mdash; <span class="accent">ITS monitoring</span></span>
+                    <span lang="nl">Agile Transformatie-enqu&ecirc;te &mdash; <span class="accent">ITS monitoring</span></span>
+                    <span lang="de">Agile-Transformation-Umfrage &mdash; <span class="accent">ITS-Monitoring</span></span>
+                </h1>
+                <p class="case-study__lede">
+                    <span lang="en">A survey measuring how staff at Utrecht University&rsquo;s ITS experience an ongoing organisational Agile transformation &mdash; designed to be repeated every few months so change can be tracked, not just announced.</span>
+                    <span lang="nl">Een enqu&ecirc;te die meet hoe ITS-medewerkers van de Universiteit Utrecht de lopende organisatorische agile transformatie ervaren &mdash; bewust opgezet om periodiek herhaald te worden, zodat verandering niet alleen aangekondigd maar ook gevolgd wordt.</span>
+                    <span lang="de">Eine Umfrage, die misst, wie Mitarbeitende des ITS der Universit&auml;t Utrecht die laufende organisatorische Agile-Transformation erleben &mdash; bewusst so aufgesetzt, dass sie regelm&auml;ssig wiederholt werden kann, damit Ver&auml;nderung nicht nur angek&uuml;ndigt, sondern auch verfolgt wird.</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- 01 Context -->
+        <section id="context">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">01</span>
+                        <span class="cs-section-head__label">
+                            <span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span>
+                        </span>
+                    </div>
+                    <h2><span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span></h2>
+                </header>
+
+                <div lang="en">
+                    <p>Utrecht University&rsquo;s IT services (ITS) were several months into an Agile transformation. The programme wanted to know: how do staff actually experience the change, how well is Agile understood in practice, and where does the transformation stall?</p>
+                    <p>Instead of a one-off sentiment check, I designed the survey as the start of a longitudinal monitoring loop &mdash; the same instrument repeated roughly every four months, so the programme can see movement between measurements rather than rely on a single snapshot.</p>
+                </div>
+                <div lang="nl">
+                    <p>De IT-dienst van de Universiteit Utrecht (ITS) was enkele maanden bezig met een agile transformatie. De programmaleiding wilde weten: hoe ervaren medewerkers de verandering echt, hoe goed wordt agile in de praktijk begrepen, en waar stagneert de transformatie?</p>
+                    <p>In plaats van een eenmalige sentimentsmeting heb ik de enqu&ecirc;te opgezet als start van een longitudinale monitoring &mdash; hetzelfde instrument telkens na ongeveer vier maanden herhaald, zodat het programma beweging tussen metingen ziet in plaats van een momentopname te moeten interpreteren.</p>
+                </div>
+                <div lang="de">
+                    <p>Der IT-Dienst der Universit&auml;t Utrecht (ITS) befand sich einige Monate in einer Agile-Transformation. Die Programmleitung wollte wissen: Wie erleben die Mitarbeitenden den Wandel wirklich, wie gut wird Agile in der Praxis verstanden, und wo stockt die Transformation?</p>
+                    <p>Statt einer einmaligen Stimmungsmessung habe ich die Umfrage als Start eines longitudinalen Monitorings aufgesetzt &mdash; dasselbe Instrument etwa alle vier Monate wiederholt, sodass das Programm Bewegung zwischen Messungen sieht statt einen isolierten Snapshot deuten zu m&uuml;ssen.</p>
+                </div>
+
+                <dl class="cs-meta">
+                    <dt><span lang="en">Client</span><span lang="nl">Opdrachtgever</span><span lang="de">Auftraggeber</span></dt>
+                    <dd>Utrecht University &mdash; ITS (TQS)</dd>
+                    <dt><span lang="en">Scope</span><span lang="nl">Scope</span><span lang="de">Scope</span></dt>
+                    <dd>
+                        <span lang="en">Organisation-wide staff survey on Agile transformation experience (250 staff in scope)</span>
+                        <span lang="nl">Organisatiebrede medewerkersenqu&ecirc;te over de ervaring met de agile transformatie (250 medewerkers in scope)</span>
+                        <span lang="de">Organisationsweite Mitarbeiterumfrage zur Erfahrung mit der Agile-Transformation (250 Mitarbeitende in Scope)</span>
+                    </dd>
+                    <dt><span lang="en">Methods</span><span lang="nl">Methoden</span><span lang="de">Methoden</span></dt>
+                    <dd>
+                        <span lang="en">Survey design (7 Likert items + 6 open-text), quantitative analysis, qualitative clustering, longitudinal monitoring plan</span>
+                        <span lang="nl">Enqu&ecirc;te-ontwerp (7 Likert-vragen + 6 open-tekst), kwantitatieve analyse, kwalitatieve clustering, longitudinaal meetplan</span>
+                        <span lang="de">Umfrage-Design (7 Likert-Fragen + 6 offene Texte), quantitative Auswertung, qualitative Clusterung, longitudinaler Messplan</span>
+                    </dd>
+                    <dt><span lang="en">Duration</span><span lang="nl">Tijdsduur</span><span lang="de">Dauer</span></dt>
+                    <dd>
+                        <span lang="en">2 weeks data collection &middot; full cycle September &mdash; November 2024</span>
+                        <span lang="nl">2 weken dataverzameling &middot; volledige cyclus september &mdash; november 2024</span>
+                        <span lang="de">2 Wochen Datenerhebung &middot; vollst&auml;ndiger Zyklus September &mdash; November 2024</span>
+                    </dd>
+                    <dt><span lang="en">Date</span><span lang="nl">Datum</span><span lang="de">Datum</span></dt>
+                    <dd>
+                        <span lang="en">September 2024 &mdash; with repeat measurements planned Feb, Jun and Sep 2025</span>
+                        <span lang="nl">September 2024 &mdash; met vervolgmetingen gepland in feb, jun en sep 2025</span>
+                        <span lang="de">September 2024 &mdash; mit geplanten Folgemessungen Februar, Juni und September 2025</span>
+                    </dd>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 02 Research -->
+        <section id="onderzoek">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">02</span>
+                        <span class="cs-section-head__label">Research</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Research &amp; instrument design</span>
+                        <span lang="nl">Onderzoek &amp; instrumentontwerp</span>
+                        <span lang="de">Research &amp; Instrument-Design</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>The instrument combined seven 5-point Likert items with six optional open-text follow-ups &mdash; short enough to respect time, rich enough to capture the <em>why</em> behind a score. Dimensions were chosen to cover both work experience (autonomy, focus, value) and transformation-specific signals (Agile knowledge, cross-department collaboration, information flow).</p>
+                    <p>The field phase ran for two weeks. 121 of 250 staff responded, a <strong>48% response rate</strong> &mdash; well above the ~25&ndash;30% benchmark for internal staff surveys.</p>
+                    <p><strong>Measured dimensions:</strong></p>
+                    <ul>
+                        <li>Autonomy in one&rsquo;s role</li>
+                        <li>Focus on project tasks</li>
+                        <li>Value delivered to the end user</li>
+                        <li>Knowledge of the Agile way of working</li>
+                        <li>Involvement of faculties and other departments</li>
+                        <li>Information about the transformation itself</li>
+                    </ul>
+                </div>
+                <div lang="nl">
+                    <p>Het instrument combineerde zeven 5-punts Likert-vragen met zes optionele open-tekstvelden &mdash; kort genoeg om tijd te respecteren, rijk genoeg om het <em>waarom</em> achter een score te vangen. De dimensies dekken zowel werkervaring (autonomie, focus, waarde) als transformatie-specifieke signalen (agile kennis, samenwerking met directies, informatievoorziening).</p>
+                    <p>De veldfase liep twee weken. 121 van 250 medewerkers reageerden, een <strong>respons van 48%</strong> &mdash; ruim boven de gebruikelijke 25&ndash;30% voor interne enqu&ecirc;tes.</p>
+                    <p><strong>Gemeten dimensies:</strong></p>
+                    <ul>
+                        <li>Autonomie in functie</li>
+                        <li>Focus op projecttaken</li>
+                        <li>Waarde voor de eindgebruiker</li>
+                        <li>Kennis over de agile werkmethode</li>
+                        <li>Betrokkenheid faculteiten / andere directies</li>
+                        <li>Informatie over het verloop van de transformatie</li>
+                    </ul>
+                </div>
+                <div lang="de">
+                    <p>Das Instrument kombinierte sieben 5-Punkte-Likert-Items mit sechs optionalen Freitext-Feldern &mdash; kurz genug, um Zeit zu respektieren, reich genug, um das <em>Warum</em> hinter einem Score zu erfassen. Die Dimensionen decken sowohl Arbeitserleben (Autonomie, Fokus, Wert) als auch transformationsspezifische Signale (Agile-Wissen, Zusammenarbeit mit anderen Einheiten, Informationsfluss) ab.</p>
+                    <p>Die Feldphase dauerte zwei Wochen. 121 von 250 Mitarbeitenden antworteten, ein <strong>R&uuml;cklauf von 48%</strong> &mdash; deutlich &uuml;ber dem &uuml;blichen Benchmark von 25&ndash;30% f&uuml;r interne Umfragen.</p>
+                    <p><strong>Gemessene Dimensionen:</strong></p>
+                    <ul>
+                        <li>Autonomie in der Rolle</li>
+                        <li>Fokus auf Projektaufgaben</li>
+                        <li>Wert f&uuml;r die Endnutzenden</li>
+                        <li>Wissen &uuml;ber die Agile-Arbeitsweise</li>
+                        <li>Einbindung von Fakult&auml;ten und anderen Einheiten</li>
+                        <li>Information &uuml;ber den Verlauf der Transformation</li>
+                    </ul>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Survey instrument</span>
+                        <span lang="nl">Artefact &mdash; Enqu&ecirc;te-instrument</span>
+                        <span lang="de">Artefakt &mdash; Umfrage-Instrument</span>
+                    </div>
+                    <div class="cs-artifact__slot"><img src="" alt="[IMAGE: agile-survey-instrument.jpg]" hidden><span>[IMAGE: agile-survey-instrument.jpg]</span></div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">7 Likert items + 6 open-text follow-ups &mdash; tight enough for 2-minute completion, rich enough to carry both score and reasoning.</span>
+                        <span lang="nl">7 Likert-vragen + 6 open-tekstvelden &mdash; kort genoeg voor 2-minuten invultijd, rijk genoeg om zowel score als redenering te dragen.</span>
+                        <span lang="de">7 Likert-Items + 6 Freitextfelder &mdash; schlank genug f&uuml;r 2-Minuten-Bearbeitung, reich genug, um Score und Begr&uuml;ndung zugleich zu tragen.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 03 Findings -->
+        <section id="bevindingen">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">03</span>
+                        <span class="cs-section-head__label">Synthesis</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Findings &amp; synthesis</span>
+                        <span lang="nl">Bevindingen &amp; synthese</span>
+                        <span lang="de">Erkenntnisse &amp; Synthese</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>Quantitative and qualitative signals were analysed in parallel: the Likert score set the temperature of each dimension; the open-text clusters explained the reasoning. That pairing made the gap between the <em>felt</em> and the <em>communicated</em> state of the transformation visible.</p>
+                </div>
+                <div lang="nl">
+                    <p>Kwantitatieve en kwalitatieve signalen zijn parallel geanalyseerd: de Likert-score zet de temperatuur van elke dimensie, de open-tekst-clusters verklaren de redenering. Juist die koppeling maakte de kloof zichtbaar tussen hoe de transformatie <em>gevoeld</em> en hoe ze <em>gecommuniceerd</em> wordt.</p>
+                </div>
+                <div lang="de">
+                    <p>Quantitative und qualitative Signale wurden parallel ausgewertet: Der Likert-Score gibt die Temperatur jeder Dimension; die Freitext-Cluster erkl&auml;ren die Begr&uuml;ndung. Genau diese Paarung machte die Diskrepanz zwischen dem <em>gef&uuml;hlten</em> und dem <em>kommunizierten</em> Zustand der Transformation sichtbar.</p>
+                </div>
+
+                <div class="cs-metrics">
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">4,06</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Autonomy in one&rsquo;s role</span>
+                            <span lang="nl">Autonomie in functie</span>
+                            <span lang="de">Autonomie in der Rolle</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">4,02</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Value for the end user</span>
+                            <span lang="nl">Waarde voor eindgebruiker</span>
+                            <span lang="de">Wert f&uuml;r Endnutzende</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">3,59</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Agile knowledge</span>
+                            <span lang="nl">Kennis over Agile</span>
+                            <span lang="de">Wissen &uuml;ber Agile</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">3,37</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Focus on project tasks</span>
+                            <span lang="nl">Focus op projecttaken</span>
+                            <span lang="de">Fokus auf Projektaufgaben</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">3,21</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Faculty / department engagement</span>
+                            <span lang="nl">Betrokkenheid faculteiten / directies</span>
+                            <span lang="de">Einbindung Fakult&auml;ten / Einheiten</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">2,90</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Information about transformation</span>
+                            <span lang="nl">Informatie over transformatie</span>
+                            <span lang="de">Information &uuml;ber Transformation</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div lang="en">
+                    <p>Three themes dominated the qualitative analysis:</p>
+                    <ul>
+                        <li><strong>Focus erosion.</strong> Staff reported too many parallel projects, constant meetings and messages, and an absence of prioritisation.</li>
+                        <li><strong>Distance from the end user.</strong> Impact is experienced as indirect, context-dependent and not objectively measured.</li>
+                        <li><strong>Transformation communication stalled.</strong> Vision, personal implications and progress are unclear; communication feels too formal and too infrequent.</li>
+                    </ul>
+                </div>
+                <div lang="nl">
+                    <p>Drie thema&rsquo;s domineerden de kwalitatieve analyse:</p>
+                    <ul>
+                        <li><strong>Focusverlies.</strong> Medewerkers benoemden te veel parallelle projecten, voortdurende meetings en berichten, en een gebrek aan prioritering.</li>
+                        <li><strong>Afstand tot de eindgebruiker.</strong> Impact wordt als indirect, contextafhankelijk en niet objectief meetbaar ervaren.</li>
+                        <li><strong>Communicatie over transformatie stokt.</strong> Visie, persoonlijke betekenis en voortgang zijn onduidelijk; communicatie voelt te formeel en te weinig frequent.</li>
+                    </ul>
+                </div>
+                <div lang="de">
+                    <p>Drei Themen dominierten die qualitative Analyse:</p>
+                    <ul>
+                        <li><strong>Fokusverlust.</strong> Mitarbeitende berichten von zu vielen parallelen Projekten, st&auml;ndigen Meetings und Nachrichten und fehlender Priorisierung.</li>
+                        <li><strong>Distanz zum Endnutzer.</strong> Impact wird als indirekt, kontextabh&auml;ngig und nicht objektiv messbar erlebt.</li>
+                        <li><strong>Transformations-Kommunikation stockt.</strong> Vision, pers&ouml;nliche Bedeutung und Fortschritt sind unklar; Kommunikation wirkt zu formell und zu selten.</li>
+                    </ul>
+                </div>
+
+                <blockquote class="cs-quote">
+                    <span lang="en">&ldquo;The Agile transformation has been running for a while, but I don&rsquo;t yet have a good picture of what it means for me and my work.&rdquo;</span>
+                    <span lang="nl">&bdquo;De Agile transformatie speelt al een tijd, maar ik heb nog niet echt een goed beeld wat dit voor mij en mijn werk betekent.&rdquo;</span>
+                    <span lang="de">&bdquo;Die Agile-Transformation l&auml;uft schon eine Weile, aber ich habe noch kein gutes Bild davon, was das f&uuml;r mich und meine Arbeit bedeutet.&ldquo;</span>
+                    <span class="cs-quote__attr">
+                        <span lang="en">&mdash; ITS staff, open-text response</span>
+                        <span lang="nl">&mdash; ITS-medewerker, open-tekst reactie</span>
+                        <span lang="de">&mdash; ITS-Mitarbeitender, Freitext-Antwort</span>
+                    </span>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- 04 Design / UX directions -->
+        <section id="ontwerp">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">04</span>
+                        <span class="cs-section-head__label">Design</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Three prioritised UX directions</span>
+                        <span lang="nl">Drie geprioriteerde UX-richtingen</span>
+                        <span lang="de">Drei priorisierte UX-Stossrichtungen</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>For each of the three programme goals, I mapped the measured pain point to a concrete UX approach that ITS could adopt &mdash; turning the survey findings into an actionable research agenda, not just a dashboard.</p>
+                </div>
+                <div lang="nl">
+                    <p>Voor elk van de drie programmadoelen heb ik het gemeten knelpunt gekoppeld aan een concrete UX-aanpak die ITS kan oppakken &mdash; zo wordt het onderzoek een actiegerichte agenda, niet alleen een dashboard.</p>
+                </div>
+                <div lang="de">
+                    <p>F&uuml;r jedes der drei Programmziele habe ich den gemessenen Schmerzpunkt mit einem konkreten UX-Ansatz verkn&uuml;pft, den ITS aufgreifen kann &mdash; so wird aus der Umfrage eine handlungsorientierte Agenda und nicht nur ein Dashboard.</p>
+                </div>
+
+                <div lang="en">
+                    <table class="cs-priority" aria-label="UX directions">
+                        <thead><tr><th>Programme goal</th><th>Pain point</th><th>UX approach</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Programme goal">Measuring value delivered to users</td><td data-label="Pain point">Staff feel only indirect impact; no objective measurement</td><td data-label="UX approach">User interviews + surveys with key users and end users to measure value and impact</td></tr>
+                            <tr><td data-label="Programme goal">Faster, more effective delivery</td><td data-label="Pain point">Multitasking and ad-hoc work undermine focus and structure</td><td data-label="UX approach">Interactive workshops, task analysis and workflow / service blueprints to identify inefficiencies</td></tr>
+                            <tr><td data-label="Programme goal">Better work experience, attractive employer</td><td data-label="Pain point">Autonomy and engagement vary strongly per team; collaboration with faculties can improve</td><td data-label="UX approach">Employee Experience Mapping and workshops with ITS staff</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="nl">
+                    <table class="cs-priority" aria-label="UX-richtingen">
+                        <thead><tr><th>Programmadoel</th><th>Knelpunt</th><th>UX-aanpak</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Programmadoel">Waarde voor gebruikers meten</td><td data-label="Knelpunt">Medewerkers ervaren alleen indirecte impact; geen objectieve meting</td><td data-label="UX-aanpak">User interviews + enqu&ecirc;tes met key users en eindgebruikers om waarde en impact te meten</td></tr>
+                            <tr><td data-label="Programmadoel">Sneller en effectiever leveren</td><td data-label="Knelpunt">Multitasking en ad-hoc taken ondermijnen focus en structuur</td><td data-label="UX-aanpak">Interactieve workshops, task analysis, workflow- en service-blueprints om inefficinties te identificeren</td></tr>
+                            <tr><td data-label="Programmadoel">Betere werkervaring, aantrekkelijke werkgever</td><td data-label="Knelpunt">Autonomie en betrokkenheid wisselen per team; samenwerking met faculteiten kan beter</td><td data-label="UX-aanpak">Employee Experience Mapping en workshops met ITS-medewerkers</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="de">
+                    <table class="cs-priority" aria-label="UX-Richtungen">
+                        <thead><tr><th>Programmziel</th><th>Schmerzpunkt</th><th>UX-Ansatz</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Programmziel">Nutzerwert messen</td><td data-label="Schmerzpunkt">Mitarbeitende erleben nur indirekten Impact; keine objektive Messung</td><td data-label="UX-Ansatz">User Interviews + Umfragen mit Key-Usern und Endnutzenden, um Wert und Impact zu messen</td></tr>
+                            <tr><td data-label="Programmziel">Schneller &amp; effektiver liefern</td><td data-label="Schmerzpunkt">Multitasking und Ad-hoc-Aufgaben unterlaufen Fokus und Struktur</td><td data-label="UX-Ansatz">Interaktive Workshops, Task Analysis, Workflow- und Service Blueprints zur Identifikation von Ineffizienzen</td></tr>
+                            <tr><td data-label="Programmziel">Bessere Arbeitserfahrung, attraktiver Arbeitgeber</td><td data-label="Schmerzpunkt">Autonomie und Einbindung variieren je Team; Zusammenarbeit mit Fakult&auml;ten kann besser</td><td data-label="UX-Ansatz">Employee Experience Mapping und Workshops mit ITS-Mitarbeitenden</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Agile transformation roadmap (Q4 2024)</span>
+                        <span lang="nl">Artefact &mdash; Agile transformatie-roadmap (Q4 2024)</span>
+                        <span lang="de">Artefakt &mdash; Agile-Transformation-Roadmap (Q4 2024)</span>
+                    </div>
+                    <div class="cs-artifact__slot cs-artifact__slot--image">
+                        <img src="../assets/images/artefacts/agile-phasing-q4.png" alt="Agile Transformation phasing Q4 2024 — four chevrons: 4 EPICs, decisions to make, clarity, commitment / ITS-UU ready to move">
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Programme-level roadmap from the same programme context. The survey findings fed directly into the &ldquo;clarity&rdquo; and &ldquo;commitment&rdquo; stages &mdash; information about the transformation (2,90) was the lowest-scoring dimension.</span>
+                        <span lang="nl">Programma-roadmap uit dezelfde programma-context. De enqu&ecirc;te-bevindingen voedden direct de &ldquo;clarity&rdquo;- en &ldquo;commitment&rdquo;-fasen &mdash; informatie over de transformatie (2,90) was de laagst scorende dimensie.</span>
+                        <span lang="de">Programm-Roadmap aus demselben Programm-Kontext. Die Umfrage-Ergebnisse flossen direkt in die &bdquo;Clarity&ldquo;- und &bdquo;Commitment&ldquo;-Phasen ein &mdash; Information &uuml;ber die Transformation (2,90) war die Dimension mit der niedrigsten Bewertung.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 05 Impact -->
+        <section id="impact">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">05</span>
+                        <span class="cs-section-head__label">Impact</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Impact &amp; handover</span>
+                        <span lang="nl">Impact &amp; overdracht</span>
+                        <span lang="de">Impact &amp; &Uuml;bergabe</span>
+                    </h2>
+                </header>
+
+                <div class="cs-metrics">
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">48%</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Response rate (121 of 250)</span>
+                            <span lang="nl">Respons (121 van 250)</span>
+                            <span lang="de">R&uuml;cklauf (121 von 250)</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">6</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Dimensions scored &amp; clustered</span>
+                            <span lang="nl">Dimensies gescoord &amp; geclusterd</span>
+                            <span lang="de">Dimensionen bewertet &amp; geclustert</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">3</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">UX directions handed to ITS</span>
+                            <span lang="nl">UX-richtingen aan ITS opgeleverd</span>
+                            <span lang="de">UX-Richtungen an ITS &uuml;bergeben</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">4x</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Re-measurements planned (longitudinal)</span>
+                            <span lang="nl">Vervolgmetingen gepland (longitudinaal)</span>
+                            <span lang="de">Folgemessungen geplant (longitudinal)</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div lang="en"><p>The results were presented to ITS management in November 2024. The report functions as both a baseline and an instrument manual: the same survey can now be repeated every few months with comparable scoring, giving the transformation programme real movement data instead of one-off sentiment.</p></div>
+                <div lang="nl"><p>De resultaten zijn in november 2024 aan het ITS-management gepresenteerd. Het rapport fungeert tegelijk als baseline en als handleiding voor het instrument: dezelfde enqu&ecirc;te kan periodiek herhaald worden met vergelijkbare scoring, zodat het transformatieprogramma daadwerkelijk beweging meet in plaats van een momentopname.</p></div>
+                <div lang="de"><p>Die Ergebnisse wurden im November 2024 dem ITS-Management pr&auml;sentiert. Der Bericht dient gleichzeitig als Baseline und als Instrument-Anleitung: Dieselbe Umfrage kann nun regelm&auml;ssig mit vergleichbarer Bewertung wiederholt werden &mdash; das Transformationsprogramm erh&auml;lt echte Bewegungsdaten statt eines Einzel-Snapshots.</p></div>
+            </div>
+        </section>
+
+        <!-- 06 Reflection -->
+        <section id="reflectie">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">06</span>
+                        <span class="cs-section-head__label">Reflection</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Reflection</span>
+                        <span lang="nl">Reflectie</span>
+                        <span lang="de">Reflexion</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p><strong>What went well:</strong> the combination of Likert and open-text in one tight instrument was the right bet. Response rate was high, and the open-text clusters gave scores a <em>voice</em> that leadership could actually do something with.</p>
+                    <p><strong>What was difficult:</strong> translating findings into <em>UX directions</em> without overstepping into programme management. The recommendations had to be credible as research output, not as an opinion piece.</p>
+                    <p><strong>What this project changed:</strong> <span class="cs-todo">[Lin fills in]</span>.</p>
+                    <p class="accent">This project shows that a well-designed survey is a UX instrument too &mdash; not just a sentiment poll. When paired with open text and repeated over time, it becomes organisational listening.</p>
+                </div>
+                <div lang="nl">
+                    <p><strong>Wat goed ging:</strong> de combinatie van Likert en open tekst in &eacute;&eacute;n strak instrument was de juiste keuze. De respons was hoog en de open-tekst-clusters gaven de scores een <em>stem</em> waar de leiding ook echt iets mee kon.</p>
+                    <p><strong>Wat lastig was:</strong> bevindingen vertalen naar <em>UX-richtingen</em> zonder in programme management te stappen. De aanbevelingen moesten geloofwaardig zijn als onderzoeksoutput, niet als meningsstuk.</p>
+                    <p><strong>Wat dit project veranderde:</strong> <span class="cs-todo">[Lin vult in]</span>.</p>
+                    <p class="accent">Dit project laat zien dat een goed ontworpen enqu&ecirc;te ook een UX-instrument is &mdash; niet alleen een sentimentsmeting. Gekoppeld aan open tekst en herhaald over tijd wordt het organisatie-luisteren.</p>
+                </div>
+                <div lang="de">
+                    <p><strong>Was gut lief:</strong> die Kombination aus Likert und Freitext in einem schlanken Instrument war die richtige Wahl. Der R&uuml;cklauf war hoch, und die Freitext-Cluster gaben den Scores eine <em>Stimme</em>, mit der die F&uuml;hrung tats&auml;chlich etwas anfangen konnte.</p>
+                    <p><strong>Was schwierig war:</strong> Erkenntnisse in <em>UX-Stossrichtungen</em> zu &uuml;bersetzen, ohne ins Programm-Management abzurutschen. Die Empfehlungen mussten als Research-Output glaubw&uuml;rdig bleiben, nicht als Meinung.</p>
+                    <p><strong>Was dieses Projekt ver&auml;ndert hat:</strong> <span class="cs-todo">[Lin erg&auml;nzt]</span>.</p>
+                    <p class="accent">Dieses Projekt zeigt, dass eine gut gestaltete Umfrage auch ein UX-Instrument ist &mdash; nicht nur eine Stimmungsabfrage. Gekoppelt mit Freitext und wiederholt &uuml;ber die Zeit wird sie zu Organisations-Zuh&ouml;ren.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cs-next">
+            <div class="cs-container">
+                <h3>
+                    <span lang="en">Next case study</span>
+                    <span lang="nl">Volgende case study</span>
+                    <span lang="de">N&auml;chste Case Study</span>
+                </h3>
+                <p>
+                    <span lang="en">Read about the digital assessment chain process mapped across seven faculties.</span>
+                    <span lang="nl">Lees over het digitale toetsketenproces dat over zeven faculteiten in kaart is gebracht.</span>
+                    <span lang="de">Lies &uuml;ber den digitalen Pr&uuml;fungs-Kettenprozess, kartiert &uuml;ber sieben Fakult&auml;ten.</span>
+                </p>
+                <a href="digitaal-toetsen.html" class="btn btn--primary">
+                    <span lang="en">Digital assessment &mdash; Lecturer Journey</span>
+                    <span lang="nl">Digitaal toetsen &mdash; Docent Journey</span>
+                    <span lang="de">Digitale Pr&uuml;fungen &mdash; Dozenten-Journey</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

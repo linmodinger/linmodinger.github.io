@@ -1,0 +1,11 @@
+.DS_Store
+.claude/
+*.log
+node_modules/
+.idea/
+.vscode/
+
+# Personal documents — niet pushen naar publieke repo
+*.docx
+*.pdf
+

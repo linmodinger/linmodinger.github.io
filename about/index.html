@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me — Lin M&ouml;dinger</title>
+    <meta name="description" content="More about Lin M&ouml;dinger — education, journey, fun facts.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=19">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        .about-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-3xl);
+        }
+
+        .about-page__back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            margin-bottom: var(--space-lg);
+            transition: color var(--transition);
+        }
+        .about-page__back:hover { color: var(--color-accent); }
+
+        .about-page__eyebrow {
+            font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+            font-size: 0.85rem;
+            color: var(--color-accent);
+            letter-spacing: 0.08em;
+            margin-bottom: var(--space-sm);
+        }
+
+        .about-page__title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.1;
+            margin-bottom: var(--space-md);
+        }
+
+        .about-page__lede {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            max-width: 640px;
+            margin-bottom: var(--space-2xl);
+        }
+
+        .about-block {
+            margin-top: var(--space-2xl);
+            padding-top: var(--space-xl);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .about-block:first-of-type {
+            border-top: none;
+            padding-top: 0;
+            margin-top: var(--space-xl);
+        }
+
+        .about-block__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+            line-height: 1.2;
+            margin-bottom: var(--space-md);
+        }
+
+        .about-block__body p + p { margin-top: 1rem; }
+
+        .about-block__placeholder {
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+
+        .about-block--with-photo {
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: var(--space-xl);
+            align-items: start;
+        }
+
+        .about-block--with-photo .about-block__title,
+        .about-block--with-photo .about-block__body {
+            grid-column: 1;
+        }
+
+        .about-block__photo {
+            grid-column: 2;
+            grid-row: 1 / span 2;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        .about-block__photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .about-block__photo--round {
+            border-radius: 50%;
+            aspect-ratio: 1 / 1;
+        }
+
+        .about-block__photo--round img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (max-width: 700px) {
+            .about-block--with-photo {
+                grid-template-columns: 1fr;
+            }
+            .about-block--with-photo .about-block__title,
+            .about-block--with-photo .about-block__body {
+                grid-column: 1;
+            }
+            .about-block__photo {
+                grid-column: 1;
+                grid-row: auto;
+                max-width: 320px;
+                margin-bottom: var(--space-md);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#about"><span lang="en">About</span><span lang="nl">Over</span><span lang="de">&Uuml;ber mich</span></a></li>
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#skills"><span lang="en">Skills</span><span lang="nl">Vaardigheden</span><span lang="de">Skills</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="about-page">
+        <a href="../index.html#about" class="about-page__back">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span lang="en">Back to home</span><span lang="nl">Terug naar home</span><span lang="de">Zur&uuml;ck zur Startseite</span>
+        </a>
+
+        <p class="about-page__eyebrow">
+            <span lang="en">About</span>
+            <span lang="nl">Over</span>
+            <span lang="de">&Uuml;ber mich</span>
+        </p>
+        <h1 class="about-page__title">
+            <span lang="en">About me</span>
+            <span lang="nl">Over mij</span>
+            <span lang="de">&Uuml;ber mich</span>
+        </h1>
+        <p class="about-page__lede">
+            <span lang="en">A bit more about who I am beyond the portfolio &mdash; where I come from, what I&rsquo;ve studied, and the things that keep me curious outside of work.</span>
+            <span lang="nl">Iets meer over wie ik ben naast het portfolio &mdash; waar ik vandaan kom, wat ik heb gestudeerd en wat me nieuwsgierig houdt buiten het werk.</span>
+            <span lang="de">Ein bisschen mehr &uuml;ber mich jenseits des Portfolios &mdash; woher ich komme, was ich studiert habe und was mich neben der Arbeit neugierig h&auml;lt.</span>
+        </p>
+
+        <section class="about-block about-block--with-photo">
+            <h2 class="about-block__title">
+                <span lang="en">Education</span>
+                <span lang="nl">Opleiding</span>
+                <span lang="de">Ausbildung</span>
+            </h2>
+            <div class="about-block__body">
+                <p class="about-block__placeholder">
+                    <span lang="en">[Education details to be added]</span>
+                    <span lang="nl">[Opleidingsgegevens worden nog toegevoegd]</span>
+                    <span lang="de">[Ausbildungsdaten folgen]</span>
+                </p>
+            </div>
+            <div class="about-block__photo about-block__photo--round">
+                <img src="../assets/images/LinM%C3%B6dinger_7IV5243-TOP.jpg" alt="Lin M&ouml;dinger" loading="lazy">
+            </div>
+        </section>
+
+        <section class="about-block">
+            <h2 class="about-block__title">
+                <span lang="en">Journey</span>
+                <span lang="nl">Levensloop</span>
+                <span lang="de">Lebenslauf</span>
+            </h2>
+            <div class="about-block__body">
+                <p lang="en">
+                    Born and raised in the south-west of Germany. A few stints abroad along the way.
+                    Moved to the Netherlands in 2015, and based in Utrecht since 2019.
+                </p>
+                <p lang="nl">
+                    Geboren en opgegroeid in het zuidwesten van Duitsland. Onderweg een paar periodes in het buitenland.
+                    In 2015 naar Nederland verhuisd en sinds 2019 woonachtig in Utrecht.
+                </p>
+                <p lang="de">
+                    Geboren und aufgewachsen im S&uuml;dwesten Deutschlands. Zwischendurch mehrere Auslandsaufenthalte.
+                    2015 in die Niederlande gezogen, seit 2019 in Utrecht.
+                </p>
+                <p class="about-block__placeholder">&hellip;to be continued&hellip;</p>
+            </div>
+        </section>
+
+        <section class="about-block">
+            <h2 class="about-block__title">
+                <span lang="en">Fun facts &amp; photos</span>
+                <span lang="nl">Fun facts &amp; foto&rsquo;s</span>
+                <span lang="de">Fun Facts &amp; Fotos</span>
+            </h2>
+            <div class="about-block__body">
+                <p class="about-block__placeholder">
+                    <span lang="en">[Hobbies &mdash; sport, art, &hellip; &mdash; and photos to be added]</span>
+                    <span lang="nl">[Hobby&rsquo;s &mdash; sport, kunst, &hellip; &mdash; en foto&rsquo;s volgen]</span>
+                    <span lang="de">[Hobbys &mdash; Sport, Kunst, &hellip; &mdash; und Fotos folgen]</span>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASReview — Usability test | Lin M&ouml;dinger</title>
+    <meta name="description" content="Case study: usability research for ASReview v1.0 — open-source AI for systematic reviews.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/case-study.css">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="case-study">
+
+        <header class="case-study__hero">
+            <div class="cs-container">
+                <a href="../index.html#projects" class="case-study__back">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span lang="en">Back to projects</span><span lang="nl">Terug naar projecten</span><span lang="de">Zur&uuml;ck zu den Projekten</span>
+                </a>
+                <p class="case-study__eyebrow">
+                    <span lang="en">Case study &mdash; 2022</span>
+                    <span lang="nl">Case study &mdash; 2022</span>
+                    <span lang="de">Case Study &mdash; 2022</span>
+                </p>
+                <h1 class="case-study__title">
+                    <span lang="en">ASReview v1.0 &mdash; <span class="accent">usability test</span></span>
+                    <span lang="nl">ASReview v1.0 &mdash; <span class="accent">usability test</span></span>
+                    <span lang="de">ASReview v1.0 &mdash; <span class="accent">Usability-Test</span></span>
+                </h1>
+                <p class="case-study__lede">
+                    <span lang="en">Usability research on the ASReview desktop application, an open-source AI tool for systematic reviews. Actionable report that fed directly into the v1.0 release.</span>
+                    <span lang="nl">Usability research op de desktop-applicatie van ASReview, een open-source AI-tool voor systematic reviews. Actionable rapport dat bijdroeg aan de v1.0 release.</span>
+                    <span lang="de">Usability-Research auf der Desktop-Anwendung von ASReview, einem Open-Source-KI-Tool f&uuml;r Systematic Reviews. Umsetzbarer Bericht, der direkt in die v1.0-Ver&ouml;ffentlichung geflossen ist.</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- 01 Context -->
+        <section id="context">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">01</span>
+                        <span class="cs-section-head__label">
+                            <span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span>
+                        </span>
+                    </div>
+                    <h2>
+                        <span lang="en">Context</span>
+                        <span lang="nl">Context</span>
+                        <span lang="de">Kontext</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        ASReview is an open-source desktop application that supports
+                        researchers in running systematic reviews using active-learning AI.
+                        Its users are data scientists, teachers, PhD researchers,
+                        developers and information specialists &mdash; a diverse audience
+                        with complex workflows.
+                    </p>
+                    <p>
+                        Just before the v1.0 release a usability test was set up to make
+                        sure the key user flows were clear and efficient. The goal: deliver
+                        hard, actionable findings the team could address before launch.
+                    </p>
+                </div>
+
+                <div lang="nl">
+                    <p>
+                        ASReview is een open-source desktop-applicatie die onderzoekers
+                        ondersteunt bij systematic reviews met behulp van actief lerende AI.
+                        De tool wordt gebruikt door datascientists, docenten, PhD-onderzoekers,
+                        ontwikkelaars en informatiespecialisten &mdash; een diverse doelgroep
+                        met complexe workflows.
+                    </p>
+                    <p>
+                        Vlak voor de v1.0-release werd een usability test opgezet om te
+                        borgen dat de belangrijkste gebruikersstromen begrijpelijk en
+                        effici&euml;nt zijn. Doel: harde, actionable bevindingen leveren die
+                        het team v&oacute;&oacute;r de release kon doorvoeren.
+                    </p>
+                </div>
+
+                <div lang="de">
+                    <p>
+                        ASReview ist eine Open-Source-Desktop-Anwendung, die Forschende
+                        bei Systematic Reviews mit Hilfe von aktiv lernender KI unterst&uuml;tzt.
+                        Zu den Nutzer:innen geh&ouml;ren Data Scientists, Dozierende, PhD-
+                        Forschende, Entwickler:innen und Information Specialists &mdash; ein
+                        diverses Publikum mit komplexen Arbeitsabl&auml;ufen.
+                    </p>
+                    <p>
+                        Kurz vor dem v1.0-Release wurde ein Usability-Test aufgesetzt, um
+                        sicherzustellen, dass die wichtigsten User Flows verst&auml;ndlich
+                        und effizient sind. Das Ziel: konkrete, umsetzbare Erkenntnisse,
+                        die das Team vor dem Release umsetzen konnte.
+                    </p>
+                </div>
+
+                <dl class="cs-meta">
+                    <dt><span lang="en">Client</span><span lang="nl">Opdrachtgever</span><span lang="de">Auftraggeber</span></dt>
+                    <dd>Utrecht University / ASReview team</dd>
+                    <dt><span lang="en">Scope</span><span lang="nl">Scope</span><span lang="de">Scope</span></dt>
+                    <dd>
+                        <span lang="en">Desktop application, 9 user flows (dashboard, new project, review, history, export, dark mode, finish, notes, social)</span>
+                        <span lang="nl">Desktop applicatie, 9 user flows (dashboard, new project, review, history, export, dark mode, finish, notes, social)</span>
+                        <span lang="de">Desktop-Anwendung, 9 User Flows (Dashboard, New Project, Review, History, Export, Dark Mode, Finish, Notes, Social)</span>
+                    </dd>
+                    <dt><span lang="en">Duration</span><span lang="nl">Tijdsduur</span><span lang="de">Dauer</span></dt>
+                    <dd>
+                        <span lang="en">3 months (test plan to report handover)</span>
+                        <span lang="nl">3 maanden (testplan tot overdracht rapport)</span>
+                        <span lang="de">3 Monate (Testplan bis &Uuml;bergabe des Berichts)</span>
+                    </dd>
+                    <dt><span lang="en">Date</span><span lang="nl">Datum</span><span lang="de">Datum</span></dt>
+                    <dd>
+                        <span lang="en">May 2022</span>
+                        <span lang="nl">Mei 2022</span>
+                        <span lang="de">Mai 2022</span>
+                    </dd>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 02 Research -->
+        <section id="onderzoek">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">02</span>
+                        <span class="cs-section-head__label">
+                            <span lang="en">Research</span><span lang="nl">Research</span><span lang="de">Research</span>
+                        </span>
+                    </div>
+                    <h2>
+                        <span lang="en">Research &amp; test plan</span>
+                        <span lang="nl">Onderzoek &amp; testplan</span>
+                        <span lang="de">Research &amp; Testplan</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        The test was conducted remotely over MS Teams with screen sharing.
+                        Six participants worked through task-based scenarios using the
+                        think-aloud method so that hesitation and confusion were captured
+                        in the moment. The group included a data scientist, a teacher /
+                        PhD researcher, a web developer and information specialists,
+                        across Mac, Windows and Linux systems.
+                    </p>
+                    <p><strong>Key scenarios in the test plan:</strong></p>
+                    <ul>
+                        <li>Upgrade ASReview to v1.0 &mdash; locate upgrade info and run it</li>
+                        <li>Explore the dashboard, open a project and interpret its status</li>
+                        <li>Create a new project, import data, label prior knowledge</li>
+                        <li>Review records and add notes during review</li>
+                        <li>Finish a review and export results</li>
+                    </ul>
+                </div>
+
+                <div lang="nl">
+                    <p>
+                        De test werd remote uitgevoerd via MS Teams met screensharing.
+                        Zes deelnemers doorliepen task-based scenario&rsquo;s volgens de
+                        think-aloud methode, zodat spontane reacties en onzekerheden
+                        direct gevangen konden worden. De groep bestond uit &eacute;&eacute;n
+                        datascientist, een docent / PhD-onderzoeker, een webontwikkelaar
+                        en informatiespecialisten &mdash; verdeeld over Mac, Windows en Linux.
+                    </p>
+                    <p><strong>Kernscenario&rsquo;s in het testplan:</strong></p>
+                    <ul>
+                        <li>Upgraden van ASReview naar v1.0 &mdash; upgrade-informatie vinden en doorvoeren</li>
+                        <li>Dashboard verkennen, een project openen en status interpreteren</li>
+                        <li>Nieuw project aanmaken, data importeren en prior knowledge labelen</li>
+                        <li>Records beoordelen en notities toevoegen tijdens review</li>
+                        <li>Een review afronden (finish) en resultaten exporteren</li>
+                    </ul>
+                </div>
+
+                <div lang="de">
+                    <p>
+                        Der Test wurde remote &uuml;ber MS Teams mit Screensharing durchgef&uuml;hrt.
+                        Sechs Teilnehmende arbeiteten task-basierte Szenarien mit der
+                        Think-aloud-Methode durch, sodass Z&ouml;gern und Verwirrung
+                        unmittelbar erfasst wurden. Zur Gruppe geh&ouml;rten eine Data
+                        Scientist, ein Dozent / PhD-Forschender, ein Web Developer und
+                        Information Specialists &mdash; verteilt &uuml;ber Mac, Windows und Linux.
+                    </p>
+                    <p><strong>Kernszenarien im Testplan:</strong></p>
+                    <ul>
+                        <li>ASReview auf v1.0 upgraden &mdash; Upgrade-Infos finden und ausf&uuml;hren</li>
+                        <li>Dashboard erkunden, ein Projekt &ouml;ffnen und den Status interpretieren</li>
+                        <li>Neues Projekt anlegen, Daten importieren, Prior Knowledge labeln</li>
+                        <li>Records reviewen und w&auml;hrend des Reviews Notizen hinzuf&uuml;gen</li>
+                        <li>Review abschliessen (Finish) und Ergebnisse exportieren</li>
+                    </ul>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Test plan / protocol</span>
+                        <span lang="nl">Artefact &mdash; Testplan / protocol</span>
+                        <span lang="de">Artefakt &mdash; Testplan / Protokoll</span>
+                    </div>
+                    <div class="cs-artifact__slot">
+                        <img src="" alt="[IMAGE: testplan-preview.jpg]" hidden>
+                        <span>[IMAGE: testplan-preview.jpg]</span>
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en"><span class="cs-todo">[Lin fills in]</span> &mdash; short note on the test protocol: why think-aloud, why this participant mix, which flows were prioritised.</span>
+                        <span lang="nl"><span class="cs-todo">[Lin vult in]</span> &mdash; korte toelichting op het testprotocol: waarom think-aloud, waarom deze groep deelnemers en welke flows prioriteit kregen.</span>
+                        <span lang="de"><span class="cs-todo">[Lin erg&auml;nzt]</span> &mdash; kurze Erl&auml;uterung zum Testprotokoll: warum Think-aloud, warum diese Teilnehmergruppe und welche Flows priorisiert wurden.</span>
+                        <!-- TODO: Lin fills in caption -->
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 03 Findings -->
+        <section id="bevindingen">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">03</span>
+                        <span class="cs-section-head__label">Synthesis</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Findings &amp; synthesis</span>
+                        <span lang="nl">Bevindingen &amp; synthese</span>
+                        <span lang="de">Erkenntnisse &amp; Synthese</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        Raw observations and quotes were synthesised through pattern recognition
+                        per screen and per flow. Findings were then prioritised by severity
+                        (critical / major / minor) and frequency. Participants&rsquo; average rating
+                        of the system: <strong>8.8 / 10</strong>.
+                    </p>
+                </div>
+                <div lang="nl">
+                    <p>
+                        De ruwe observaties en quotes zijn gesynthetiseerd via patroonherkenning
+                        per scherm en per flow. Bevindingen zijn vervolgens geprioriteerd op
+                        basis van ernst (critical / major / minor) en frequentie. Gemiddelde
+                        beoordeling van het systeem door deelnemers: <strong>8,8 / 10</strong>.
+                    </p>
+                </div>
+                <div lang="de">
+                    <p>
+                        Die Rohbeobachtungen und Zitate wurden pro Screen und pro Flow durch
+                        Mustererkennung synthetisiert. Anschliessend wurden die Erkenntnisse
+                        nach Schweregrad (Critical / Major / Minor) und H&auml;ufigkeit
+                        priorisiert. Durchschnittliche Bewertung des Systems durch die
+                        Teilnehmenden: <strong>8,8 / 10</strong>.
+                    </p>
+                </div>
+
+                <div lang="en">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead>
+                            <tr><th scope="col">Issue</th><th scope="col">Severity</th><th scope="col">Recommendation</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Issue">Beta-upgrade info not findable (all participants)</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Recommendation">Surface upgrade command and beta instructions prominently on homepage and in-app</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Dashboard: cumulation of records misunderstood</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Recommendation">Show progress per project with name + status, click-through to review / analytics</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Notes cannot be saved &mdash; no save button</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Recommendation">Notes field next to abstract, save button or auto-save on labelling</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Create / import buttons overlap text when scrolling</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Recommendation">Single menu icon that reveals create &amp; import on hover</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Finish button hard to find and consequences unclear</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Recommendation">Pause &amp; finish controls on the review screen; warning on finish</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Social media: Facebook irrelevant, LinkedIn / GitHub missing</td>
+                                <td data-label="Severity"><span class="cs-badge cs-badge--minor">Minor</span></td>
+                                <td data-label="Recommendation">Remove Facebook, add LinkedIn, GitHub and Instagram</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="nl">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead>
+                            <tr><th scope="col">Issue</th><th scope="col">Ernst</th><th scope="col">Aanbeveling</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Issue">Beta-upgrade informatie niet vindbaar (alle deelnemers)</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Aanbeveling">Upgrade-commando en beta-instructie prominent op homepage en in app</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Dashboard: cumulatie van records onbegrepen</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Aanbeveling">Voortgang per project tonen, met naam + status, klikbaar naar review/analytics</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Notes kunnen niet opgeslagen worden &mdash; geen save-knop</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Aanbeveling">Notes-veld naast abstract, save-knop of automatisch opslaan bij labelen</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Create / import-knoppen overlappen tekst bij scrollen</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Aanbeveling">E&eacute;n menu-icoon waar create &amp; import uit openvouwen bij hover</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Finish-knop slecht vindbaar en gevolgen onduidelijk</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Aanbeveling">Pause &amp; finish-knoppen op review-scherm; waarschuwing bij finish</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Issue">Social media: Facebook niet relevant, LinkedIn / GitHub ontbreken</td>
+                                <td data-label="Ernst"><span class="cs-badge cs-badge--minor">Minor</span></td>
+                                <td data-label="Aanbeveling">Facebook verwijderen, LinkedIn, GitHub en Instagram toevoegen</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="de">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead>
+                            <tr><th scope="col">Problem</th><th scope="col">Schweregrad</th><th scope="col">Empfehlung</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Problem">Beta-Upgrade-Infos nicht auffindbar (alle Teilnehmenden)</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Empfehlung">Upgrade-Befehl und Beta-Anleitung prominent auf Homepage und in der App platzieren</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Problem">Dashboard: Kumulation der Records unverstanden</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Empfehlung">Fortschritt pro Projekt zeigen, mit Name + Status, Klick-Through zu Review/Analytics</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Problem">Notizen nicht speicherbar &mdash; kein Save-Button</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--critical">Critical</span></td>
+                                <td data-label="Empfehlung">Notizenfeld neben dem Abstract, Save-Button oder Auto-Save beim Labeln</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Problem">Create / Import-Buttons &uuml;berlappen Text beim Scrollen</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Empfehlung">Ein Men&uuml;-Icon, das Create &amp; Import beim Hover aufklappt</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Problem">Finish-Button schwer auffindbar und Folgen unklar</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td>
+                                <td data-label="Empfehlung">Pause- &amp; Finish-Buttons auf dem Review-Screen; Warnhinweis bei Finish</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Problem">Social Media: Facebook irrelevant, LinkedIn / GitHub fehlen</td>
+                                <td data-label="Schweregrad"><span class="cs-badge cs-badge--minor">Minor</span></td>
+                                <td data-label="Empfehlung">Facebook entfernen, LinkedIn, GitHub und Instagram hinzuf&uuml;gen</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <blockquote class="cs-quote">
+                    <span lang="en">&ldquo;Ehm&hellip; I can&rsquo;t find where to save my notes, that&rsquo;s annoying.&rdquo;</span>
+                    <span lang="nl">&bdquo;Ehm&hellip; ik kan niet vinden waar ik mijn notes moet opslaan, dat is vervelend.&rdquo;</span>
+                    <span lang="de">&bdquo;&Auml;hm&hellip; ich finde nicht, wo ich meine Notizen speichern kann, das nervt.&ldquo;</span>
+                    <span class="cs-quote__attr">
+                        <span lang="en">&mdash; Participant, review screen</span>
+                        <span lang="nl">&mdash; Deelnemer, review-scherm</span>
+                        <span lang="de">&mdash; Teilnehmer, Review-Screen</span>
+                    </span>
+                </blockquote>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Review screen, notes flow</span>
+                        <span lang="nl">Artefact &mdash; Review-scherm, notes-flow</span>
+                        <span lang="de">Artefakt &mdash; Review-Screen, Notes-Flow</span>
+                    </div>
+                    <div class="cs-artifact__slot cs-artifact__slot--image">
+                        <img src="../assets/images/artefacts/asreview-review-screen.png" alt="ASReview review screen showing an abstract with Irrelevant / Relevant buttons and an Add note link — notes could not be saved directly">
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">The review screen where participants hit the notes-saving issue &mdash; no save button, no clear confirmation. Addressed in v1.0 by binding note saving to labelling the record.</span>
+                        <span lang="nl">Het review-scherm waar deelnemers tegen het notes-probleem aanliepen &mdash; geen save-knop, geen duidelijke bevestiging. In v1.0 opgelost door opslaan te koppelen aan het labelen van de record.</span>
+                        <span lang="de">Der Review-Screen, auf dem Teilnehmende das Notes-Problem trafen &mdash; kein Save-Button, keine klare Best&auml;tigung. In v1.0 gel&ouml;st, indem das Speichern an das Labeln des Records gekoppelt wurde.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 04 Design -->
+        <section id="ontwerp">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">04</span>
+                        <span class="cs-section-head__label">Design</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Design &amp; prototyping</span>
+                        <span lang="nl">Ontwerp &amp; prototyping</span>
+                        <span lang="de">Design &amp; Prototyping</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        Where recommendations had visual impact, low-fi sketches
+                        were added to quickly align with developers. Focus stayed
+                        on concepts that could land in v1.0 &mdash; broader redesigns
+                        were intentionally kept out of scope to protect the release.
+                    </p>
+                </div>
+                <div lang="nl">
+                    <p>
+                        Waar aanbevelingen visuele impact hadden, zijn low-fi schetsen
+                        toegevoegd om snel alignment met ontwikkelaars te krijgen.
+                        Focus lag op concepten die direct in v1.0 meegenomen konden
+                        worden &mdash; uitgebreide herontwerpen werden bewust buiten scope
+                        gehouden om de releasetiming niet in gevaar te brengen.
+                    </p>
+                </div>
+                <div lang="de">
+                    <p>
+                        Wo Empfehlungen visuellen Einfluss hatten, wurden Low-fi-Skizzen
+                        hinzugef&uuml;gt, um sich schnell mit den Entwickler:innen
+                        abzustimmen. Der Fokus lag auf Konzepten, die direkt in v1.0
+                        einfliessen konnten &mdash; gr&ouml;ssere Redesigns wurden bewusst
+                        ausgeklammert, um den Release nicht zu gef&auml;hrden.
+                    </p>
+                </div>
+
+                <div class="cs-beforeafter">
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Original</span><span lang="nl">Origineel</span><span lang="de">Original</span>
+                        </div>
+                        <div class="cs-beforeafter__slot cs-beforeafter__slot--image"><img src="../assets/images/artefacts/asreview-dashboard.png" alt="Original ASReview projects dashboard — cumulative counters for Projects in Review, Labeled Records and Relevant Records without per-project context"></div>
+                        <figcaption>
+                            <span lang="en">Dashboard shows cumulative records without project context &mdash; three participants didn&rsquo;t understand it.</span>
+                            <span lang="nl">Dashboard toont cumulatieve records zonder projectcontext &mdash; drie deelnemers begrepen dit niet.</span>
+                            <span lang="de">Das Dashboard zeigt kumulative Records ohne Projektkontext &mdash; drei Teilnehmende verstanden das nicht.</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Sketch / prototype</span><span lang="nl">Schets / prototype</span><span lang="de">Skizze / Prototyp</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: sketch-dashboard.jpg]" hidden><span>[IMAGE: sketch-dashboard.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Overview per project with progress and direct click-through to review or analytics page.</span>
+                            <span lang="nl">Overzicht per project, met voortgang en directe klik naar review- of analytics-pagina.</span>
+                            <span lang="de">&Uuml;bersicht pro Projekt mit Fortschritt und direktem Klick zur Review- oder Analytics-Seite.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="cs-beforeafter">
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Original</span><span lang="nl">Origineel</span><span lang="de">Original</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: original-create.jpg]" hidden><span>[IMAGE: original-create.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Create &amp; import as two separate fixed buttons that overlap text.</span>
+                            <span lang="nl">Create &amp; import als twee losse, fixed knoppen die tekst overlappen.</span>
+                            <span lang="de">Create &amp; Import als zwei einzelne fixe Buttons, die Text &uuml;berlappen.</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Sketch / prototype</span><span lang="nl">Schets / prototype</span><span lang="de">Skizze / Prototyp</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: sketch-create.jpg]" hidden><span>[IMAGE: sketch-create.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">A single menu icon that reveals create and import on hover &mdash; less cognitive load.</span>
+                            <span lang="nl">&Eacute;&eacute;n menu-icoon dat create en import reveals bij hover &mdash; minder cognitieve load.</span>
+                            <span lang="de">Ein einziges Men&uuml;-Icon, das Create und Import beim Hover aufklappt &mdash; weniger kognitive Last.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Low-fi prototypes</span>
+                        <span lang="nl">Artefact &mdash; Low-fi prototypes</span>
+                        <span lang="de">Artefakt &mdash; Low-fi-Prototypen</span>
+                    </div>
+                    <div class="cs-artifact__gallery">
+                        <div class="cs-artifact__slot">[IMAGE: lofi-1.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: lofi-2.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: lofi-3.jpg]</div>
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Low-fi sketches for dashboard overview, notes flow and finish warning.</span>
+                        <span lang="nl">Low-fi schetsen van dashboard-overzicht, notes-flow en finish-waarschuwing.</span>
+                        <span lang="de">Low-fi-Skizzen f&uuml;r Dashboard-&Uuml;bersicht, Notes-Flow und Finish-Warnung.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 05 Impact -->
+        <section id="impact">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">05</span>
+                        <span class="cs-section-head__label">Impact</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Impact &amp; handover</span>
+                        <span lang="nl">Impact &amp; overdracht</span>
+                        <span lang="de">Impact &amp; &Uuml;bergabe</span>
+                    </h2>
+                </header>
+
+                <div class="cs-metrics">
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">8,8 <span style="font-size:.9rem; color: var(--cs-text-muted);">/10</span></span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Average system rating</span>
+                            <span lang="nl">Gemiddelde beoordeling van het systeem</span>
+                            <span lang="de">Durchschnittliche Systembewertung</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">9</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">User flows tested</span>
+                            <span lang="nl">Geteste user flows</span>
+                            <span lang="de">Getestete User Flows</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">v1.0</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Release informed by findings</span>
+                            <span lang="nl">Release op basis van bevindingen</span>
+                            <span lang="de">Release basierend auf Erkenntnissen</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">100%</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Of recommendations adopted in v1.0</span>
+                            <span lang="nl">Van aanbevelingen overgenomen in v1.0</span>
+                            <span lang="de">Der Empfehlungen in v1.0 &uuml;bernommen</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div lang="en">
+                    <p>
+                        The report was structured per screen so developers could see
+                        per component exactly what was happening: observation, quote
+                        and recommendation side by side. Findings were walked through
+                        with the team and prioritised for the v1.0 release.
+                    </p>
+                </div>
+                <div lang="nl">
+                    <p>
+                        Het rapport is gestructureerd per scherm zodat ontwikkelaars per
+                        component konden zien wat er speelde: observatie, quote en
+                        aanbeveling naast elkaar. Samen met het team zijn de bevindingen
+                        doorgenomen en geprioriteerd voor de v1.0-release.
+                    </p>
+                </div>
+                <div lang="de">
+                    <p>
+                        Der Bericht wurde pro Screen strukturiert, sodass die
+                        Entwickler:innen pro Komponente genau sehen konnten, was los war:
+                        Beobachtung, Zitat und Empfehlung nebeneinander. Die Erkenntnisse
+                        wurden gemeinsam mit dem Team durchgegangen und f&uuml;r den
+                        v1.0-Release priorisiert.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 Reflection -->
+        <section id="reflectie">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">06</span>
+                        <span class="cs-section-head__label">Reflection</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Reflection</span>
+                        <span lang="nl">Reflectie</span>
+                        <span lang="de">Reflexion</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p><strong>What went well:</strong> remote testing over MS Teams worked smoothly with this audience &mdash; researchers are comfortable with screen sharing. The diversity of OS and roles produced rich, non-overlapping feedback.</p>
+                    <p><strong>What was difficult:</strong> the v1.0 release schedule was tight. Scope discipline on recommendations was essential &mdash; which ones are quick wins before release, which can land in v1.1.</p>
+                    <p><strong>What this project changed:</strong> <span class="cs-todo">[Lin fills in]</span>.</p>
+                    <p class="accent">This project illustrates how focused, pragmatic UX research delivers tangible product improvements even under time pressure.</p>
+                </div>
+
+                <div lang="nl">
+                    <p><strong>Wat goed ging:</strong> remote testing via MS Teams werkte soepel met deze doelgroep &mdash; onderzoekers zijn comfortabel met screensharing. De diversiteit van OS en rollen leverde rijke, niet-overlappende feedback.</p>
+                    <p><strong>Wat lastig was:</strong> de v1.0-releaseplanning zat strak. Scope-discipline in de aanbevelingen was nodig: wat is een quick win v&oacute;&oacute;r release, wat kan in v1.1 landen.</p>
+                    <p><strong>Wat dit project veranderde:</strong> <span class="cs-todo">[Lin vult in]</span>.<!-- TODO: Lin fills in personal reflection --></p>
+                    <p class="accent">Dit project illustreert hoe gerichte, pragmatische UX-research ook onder tijdsdruk tastbare product-verbeteringen oplevert.</p>
+                </div>
+
+                <div lang="de">
+                    <p><strong>Was gut lief:</strong> Remote-Testing &uuml;ber MS Teams funktionierte bei dieser Zielgruppe reibungslos &mdash; Forschende sind vertraut mit Screensharing. Die Vielfalt der Betriebssysteme und Rollen lieferte reichhaltiges, nicht &uuml;berlappendes Feedback.</p>
+                    <p><strong>Was schwierig war:</strong> der v1.0-Release-Plan war eng. Scope-Disziplin bei den Empfehlungen war entscheidend &mdash; was ist ein Quick Win vor dem Release, was kann in v1.1 landen.</p>
+                    <p><strong>Was dieses Projekt ver&auml;ndert hat:</strong> <span class="cs-todo">[Lin erg&auml;nzt]</span>.</p>
+                    <p class="accent">Dieses Projekt zeigt, wie fokussierte, pragmatische UX-Research selbst unter Zeitdruck greifbare Produktverbesserungen liefert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cs-next">
+            <div class="cs-container">
+                <h3>
+                    <span lang="en">Next case study</span>
+                    <span lang="nl">Volgende case study</span>
+                    <span lang="de">N&auml;chste Case Study</span>
+                </h3>
+                <p>
+                    <span lang="en">Read about usability research on the IAM Roles &amp; Rights prototype.</span>
+                    <span lang="nl">Lees over usability research op het IAM Rollen &amp; Rechten prototype.</span>
+                    <span lang="de">Lies &uuml;ber Usability-Research am IAM Rollen &amp; Rechte-Prototyp.</span>
+                </p>
+                <a href="iam-roles-rechten.html" class="btn btn--primary">IAM &mdash; roles &amp; rights</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

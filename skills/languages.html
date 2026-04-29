@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages — Lin M&ouml;dinger</title>
+    <meta name="description" content="Languages Lin M&ouml;dinger speaks, with CEFR proficiency levels.">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=10">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* --- Skill detail page layout --- */
+        .skill-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-3xl);
+        }
+
+        .skill-page__back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-text-light);
+            font-size: 0.9rem;
+            margin-bottom: var(--space-lg);
+            transition: color var(--transition);
+        }
+        .skill-page__back:hover { color: var(--color-accent); }
+
+        .skill-page__eyebrow {
+            font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+            font-size: 0.85rem;
+            color: var(--color-accent);
+            letter-spacing: 0.08em;
+            margin-bottom: var(--space-sm);
+        }
+
+        .skill-page__title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.1;
+            margin-bottom: var(--space-md);
+        }
+
+        .skill-page__lede {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            max-width: 640px;
+            margin-bottom: var(--space-2xl);
+        }
+
+        /* Languages grid */
+        .lang-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: var(--space-lg);
+            margin-top: var(--space-lg);
+        }
+
+        .lang-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: var(--space-sm);
+        }
+
+        .lang-flag {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 2px solid var(--color-white);
+        }
+
+        .lang-flag svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .lang-name {
+            font-family: var(--font-display);
+            font-size: 1.35rem;
+            line-height: 1.2;
+        }
+
+        .lang-level {
+            font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+            font-size: 0.95rem;
+            color: var(--color-accent);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+        }
+
+        .lang-note {
+            margin-top: var(--space-2xl);
+            padding: var(--space-md);
+            background: var(--color-bg-alt);
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+        }
+
+        .lang-note strong {
+            color: var(--color-text);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#skills"><span lang="en">Skills</span><span lang="nl">Vaardigheden</span><span lang="de">Skills</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="skill-page">
+        <a href="../index.html#skills" class="skill-page__back">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span lang="en">Back to skills</span><span lang="nl">Terug naar skills</span><span lang="de">Zur&uuml;ck zu den Skills</span>
+        </a>
+
+        <p class="skill-page__eyebrow">
+            <span lang="en">Skill &mdash; Facilitation &amp; Tools</span>
+            <span lang="nl">Skill &mdash; Facilitatie &amp; tools</span>
+            <span lang="de">Skill &mdash; Facilitation &amp; Tools</span>
+        </p>
+        <h1 class="skill-page__title">
+            <span lang="en">Languages</span>
+            <span lang="nl">Talen</span>
+            <span lang="de">Sprachen</span>
+        </h1>
+        <p class="skill-page__lede">
+            <span lang="en">Five languages across work and research. Enables direct interviews, workshops and reporting across multilingual teams.</span>
+            <span lang="nl">Vijf talen in werk en onderzoek. Maakt directe interviews, workshops en rapportage binnen meertalige teams mogelijk.</span>
+            <span lang="de">F&uuml;nf Sprachen in Arbeit und Research. Erm&ouml;glicht direkte Interviews, Workshops und Berichte in mehrsprachigen Teams.</span>
+        </p>
+
+        <div class="lang-grid">
+
+            <!-- German -->
+            <div class="lang-card">
+                <div class="lang-flag" aria-hidden="true">
+                    <svg viewBox="0 0 90 90">
+                        <defs><clipPath id="clip-de"><circle cx="45" cy="45" r="45"/></clipPath></defs>
+                        <g clip-path="url(#clip-de)">
+                            <rect width="90" height="30" fill="#000"/>
+                            <rect y="30" width="90" height="30" fill="#DD0000"/>
+                            <rect y="60" width="90" height="30" fill="#FFCE00"/>
+                        </g>
+                    </svg>
+                </div>
+                <span class="lang-name">
+                    <span lang="en">German</span><span lang="nl">Duits</span><span lang="de">Deutsch</span>
+                </span>
+                <span class="lang-level">C1&ndash;C2</span>
+            </div>
+
+            <!-- Dutch -->
+            <div class="lang-card">
+                <div class="lang-flag" aria-hidden="true">
+                    <svg viewBox="0 0 90 90">
+                        <defs><clipPath id="clip-nl"><circle cx="45" cy="45" r="45"/></clipPath></defs>
+                        <g clip-path="url(#clip-nl)">
+                            <rect width="90" height="30" fill="#AE1C28"/>
+                            <rect y="30" width="90" height="30" fill="#FFFFFF"/>
+                            <rect y="60" width="90" height="30" fill="#21468B"/>
+                        </g>
+                    </svg>
+                </div>
+                <span class="lang-name">
+                    <span lang="en">Dutch</span><span lang="nl">Nederlands</span><span lang="de">Niederl&auml;ndisch</span>
+                </span>
+                <span class="lang-level">C1</span>
+            </div>
+
+            <!-- English -->
+            <div class="lang-card">
+                <div class="lang-flag" aria-hidden="true">
+                    <svg viewBox="0 0 90 90">
+                        <defs><clipPath id="clip-en"><circle cx="45" cy="45" r="45"/></clipPath></defs>
+                        <g clip-path="url(#clip-en)">
+                            <rect width="90" height="90" fill="#012169"/>
+                            <path d="M0 0 L90 90 M90 0 L0 90" stroke="#FFFFFF" stroke-width="18"/>
+                            <path d="M0 0 L90 90 M90 0 L0 90" stroke="#C8102E" stroke-width="8"/>
+                            <path d="M45 0 V90 M0 45 H90" stroke="#FFFFFF" stroke-width="24"/>
+                            <path d="M45 0 V90 M0 45 H90" stroke="#C8102E" stroke-width="12"/>
+                        </g>
+                    </svg>
+                </div>
+                <span class="lang-name">
+                    <span lang="en">English</span><span lang="nl">Engels</span><span lang="de">Englisch</span>
+                </span>
+                <span class="lang-level">C1</span>
+            </div>
+
+            <!-- Spanish -->
+            <div class="lang-card">
+                <div class="lang-flag" aria-hidden="true">
+                    <svg viewBox="0 0 90 90">
+                        <defs><clipPath id="clip-es"><circle cx="45" cy="45" r="45"/></clipPath></defs>
+                        <g clip-path="url(#clip-es)">
+                            <rect width="90" height="22.5" fill="#AA151B"/>
+                            <rect y="22.5" width="90" height="45" fill="#F1BF00"/>
+                            <rect y="67.5" width="90" height="22.5" fill="#AA151B"/>
+                        </g>
+                    </svg>
+                </div>
+                <span class="lang-name">
+                    <span lang="en">Spanish</span><span lang="nl">Spaans</span><span lang="de">Spanisch</span>
+                </span>
+                <span class="lang-level">C1</span>
+            </div>
+
+            <!-- Italian -->
+            <div class="lang-card">
+                <div class="lang-flag" aria-hidden="true">
+                    <svg viewBox="0 0 90 90">
+                        <defs><clipPath id="clip-it"><circle cx="45" cy="45" r="45"/></clipPath></defs>
+                        <g clip-path="url(#clip-it)">
+                            <rect width="30" height="90" fill="#009246"/>
+                            <rect x="30" width="30" height="90" fill="#FFFFFF"/>
+                            <rect x="60" width="30" height="90" fill="#CE2B37"/>
+                        </g>
+                    </svg>
+                </div>
+                <span class="lang-name">
+                    <span lang="en">Italian</span><span lang="nl">Italiaans</span><span lang="de">Italienisch</span>
+                </span>
+                <span class="lang-level">B2&ndash;C1</span>
+            </div>
+
+        </div>
+
+        <div class="lang-note">
+            <span lang="en"><strong>Levels follow the CEFR scale.</strong> C1 = fluent in professional contexts (interviews, workshops, reports). C2 = near-native. B2 = confident everyday and most work contexts.</span>
+            <span lang="nl"><strong>Niveaus volgens het ERK-kader.</strong> C1 = vloeiend in professionele contexten (interviews, workshops, rapporten). C2 = bijna moedertaal. B2 = zelfstandig in dagelijkse en meeste werkcontexten.</span>
+            <span lang="de"><strong>Level nach dem GER (Gemeinsamer Europ&auml;ischer Referenzrahmen).</strong> C1 = fliessend im professionellen Kontext (Interviews, Workshops, Berichte). C2 = nahezu muttersprachlich. B2 = sicher im Alltag und den meisten Arbeitskontexten.</span>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

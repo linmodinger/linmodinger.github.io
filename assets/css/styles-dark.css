@@ -1,0 +1,68 @@
+/* ============================================
+   Dark Theme Overrides — load AFTER styles.css
+   Only redefines color tokens & a few hard-coded
+   light values. Layout, spacing, type unchanged.
+   ============================================ */
+
+:root {
+    /* Surfaces — warm, deep neutrals (not pure black) */
+    --color-bg: #15140F;
+    --color-bg-alt: #1F1D18;
+    --color-bg-dark: #0D0C09;
+
+    /* Text — warm off-white for that "sovereign" feel */
+    --color-text: #EDE7DB;
+    --color-text-light: #B5AE9F;
+    --color-text-muted: #7E7868;
+
+    /* Bordeaux accent — slightly brighter so it sings on dark */
+    --color-accent: #B8485A;
+    --color-accent-light: #D26478;
+    --color-accent-soft: rgba(184, 72, 90, 0.14);
+
+    /* Borders & "card" surfaces */
+    --color-border: #322F28;
+    --color-white: #25221C;  /* was used as card/surface bg — now elevated dark */
+
+    /* Heavier shadows so they remain visible on dark bg */
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.5), 0 1px 2px rgba(0,0,0,0.4);
+    --shadow-md: 0 4px 20px rgba(0,0,0,0.45);
+    --shadow-lg: 0 10px 40px rgba(0,0,0,0.55);
+}
+
+/* Nav has a hard-coded light rgba in styles.css — override */
+.nav {
+    background: rgba(21, 20, 15, 0.85);
+    border-bottom-color: transparent;
+}
+
+.nav--scrolled {
+    background: rgba(21, 20, 15, 0.95);
+    border-bottom-color: var(--color-border);
+}
+
+/* Mobile nav menu sits on top — keep its surface dark too */
+@media (max-width: 768px) {
+    .nav__links {
+        background: rgba(21, 20, 15, 0.98);
+    }
+}
+
+/* Footer originally uses --color-bg-dark with white text — push it
+   even darker so it still reads as a distinct base from the body bg */
+.footer {
+    background: #0A0907;
+}
+
+/* SVG strokes that used --color-bg as a "knockout" against a card —
+   adjust so the cut-out matches the new card surface (--color-white) */
+.timeline svg circle,
+.timeline__dot {
+    stroke: var(--color-white);
+}
+
+/* Selection */
+::selection {
+    background: var(--color-accent);
+    color: var(--color-text);
+}

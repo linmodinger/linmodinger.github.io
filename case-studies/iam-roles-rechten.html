@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAM Roles &amp; Rights — Usability test | Lin M&ouml;dinger</title>
+    <meta name="description" content="Case study: usability test and card sorting on the IAM Roles &amp; Rights prototype, Utrecht University.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/case-study.css">
+    <script>
+        (function () {
+            var s = localStorage.getItem('site-lang');
+            var l = (s === 'de' || s === 'en' || s === 'nl') ? s : 'en';
+            document.documentElement.setAttribute('data-lang', l);
+            document.documentElement.setAttribute('lang', l);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="../index.html" class="nav__logo">Lin<span class="accent">.</span></a>
+            <ul class="nav__links">
+                <li><a href="../index.html#projects"><span lang="en">Projects</span><span lang="nl">Projecten</span><span lang="de">Projekte</span></a></li>
+                <li><a href="../index.html#contact" class="btn btn--small">Contact</a></li>
+                <li class="nav__lang">
+                    <div class="lang-switch">
+                        <button type="button" class="lang-switch__trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+                            <span class="lang-switch__current">EN</span>
+                            <svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <ul class="lang-switch__menu" role="listbox" hidden>
+                            <li><button type="button" data-lang="nl" role="option" aria-selected="false">NL</button></li>
+                            <li><button type="button" data-lang="de" role="option" aria-selected="false">DE</button></li>
+                            <li><button type="button" data-lang="en" role="option" aria-selected="true">EN</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="case-study">
+
+        <header class="case-study__hero">
+            <div class="cs-container">
+                <a href="../index.html#projects" class="case-study__back">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span lang="en">Back to projects</span><span lang="nl">Terug naar projecten</span><span lang="de">Zur&uuml;ck zu den Projekten</span>
+                </a>
+                <p class="case-study__eyebrow">Case study &mdash; 2023</p>
+                <h1 class="case-study__title">
+                    <span lang="en">IAM Roles &amp; Rights &mdash; <span class="accent">approval flow</span></span>
+                    <span lang="nl">IAM Rollen &amp; Rechten &mdash; <span class="accent">beoordelen</span></span>
+                    <span lang="de">IAM Rollen &amp; Rechte &mdash; <span class="accent">Genehmigung</span></span>
+                </h1>
+                <p class="case-study__lede">
+                    <span lang="en">Usability testing and card sorting on the approval screen of the IAM Roles &amp; Rights prototype. Research into how staff from four faculties want to review requests.</span>
+                    <span lang="nl">Usability testing en card sorting op het beoordelingsscherm van het IAM Rollen &amp; Rechten prototype. Onderzoek naar hoe medewerkers van vier faculteiten aanvragen willen beoordelen.</span>
+                    <span lang="de">Usability-Tests und Card Sorting auf dem Genehmigungs-Screen des IAM Rollen &amp; Rechte-Prototyps. Research dar&uuml;ber, wie Mitarbeitende aus vier Fakult&auml;ten Antr&auml;ge bewerten wollen.</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- 01 Context -->
+        <section id="context">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">01</span>
+                        <span class="cs-section-head__label">
+                            <span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span>
+                        </span>
+                    </div>
+                    <h2>
+                        <span lang="en">Context</span><span lang="nl">Context</span><span lang="de">Kontext</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        Utrecht University&rsquo;s IAM programme was developing a new system
+                        for requesting and approving roles &amp; rights. Approvers are
+                        spread across faculties and roles: IT support, project leads,
+                        functional managers, educational support staff and administrators.
+                    </p>
+                    <p>
+                        The existing process felt <em>tiring</em> for many &mdash; every request
+                        required re-orienting, and it was not always clear who was
+                        responsible. The prototype was meant to streamline this. The goal
+                        of this usability test: validate whether the approval screen
+                        matched approvers&rsquo; expectations, and surface friction before
+                        further development.
+                    </p>
+                </div>
+
+                <div lang="nl">
+                    <p>
+                        Binnen het IAM-programma van Utrecht University werd een nieuw
+                        systeem voor het aanvragen en beoordelen van rollen &amp; rechten
+                        ontwikkeld. Beoordelaars zijn verspreid over faculteiten en rollen:
+                        ICT-ondersteuners, projectleiders, functioneel beheerders,
+                        onderwijskundig ondersteuners en administrateurs.
+                    </p>
+                    <p>
+                        Het bestaande proces voelde voor velen als <em>vermoeiend</em> &mdash;
+                        iedere aanvraag vergde opnieuw inleven, en het was niet altijd
+                        helder wie verantwoordelijk was. Het prototype moest dit proces
+                        stroomlijnen. Doel van deze usability test: valideren of het
+                        beoordelingsscherm aansluit bij de verwachtingen van de
+                        beoordelaars en waar hobbels zitten v&oacute;&oacute;r verdere ontwikkeling.
+                    </p>
+                </div>
+
+                <div lang="de">
+                    <p>
+                        Im IAM-Programm der Universit&auml;t Utrecht wurde ein neues System
+                        f&uuml;r das Anfordern und Genehmigen von Rollen &amp; Rechten
+                        entwickelt. Die Genehmigenden verteilen sich &uuml;ber Fakult&auml;ten
+                        und Rollen: IT-Support, Projektleitende, Functional Manager,
+                        p&auml;dagogische Unterst&uuml;tzung und Administrator:innen.
+                    </p>
+                    <p>
+                        Der bestehende Prozess f&uuml;hlte sich f&uuml;r viele <em>erm&uuml;dend</em>
+                        an &mdash; jeder Antrag verlangte erneutes Einarbeiten, und es war
+                        nicht immer klar, wer zust&auml;ndig war. Der Prototyp sollte
+                        diesen Prozess verschlanken. Ziel dieses Usability-Tests: pr&uuml;fen,
+                        ob der Genehmigungs-Screen den Erwartungen der Genehmigenden
+                        entspricht, und Friktionspunkte vor der Weiterentwicklung aufdecken.
+                    </p>
+                </div>
+
+                <dl class="cs-meta">
+                    <dt><span lang="en">Client</span><span lang="nl">Opdrachtgever</span><span lang="de">Auftraggeber</span></dt>
+                    <dd>
+                        <span lang="en">Utrecht University &mdash; IAM programme</span>
+                        <span lang="nl">Utrecht University &mdash; IAM programma</span>
+                        <span lang="de">Universit&auml;t Utrecht &mdash; IAM-Programm</span>
+                    </dd>
+                    <dt><span lang="en">Scope</span><span lang="nl">Scope</span><span lang="de">Scope</span></dt>
+                    <dd>
+                        <span lang="en">Approval screen in an Axure prototype (login, approve, overview, reject)</span>
+                        <span lang="nl">Beoordelingsscherm in een Axure-prototype (login, beoordelen, overzicht, afkeuren)</span>
+                        <span lang="de">Genehmigungs-Screen in einem Axure-Prototyp (Login, Genehmigen, &Uuml;bersicht, Ablehnen)</span>
+                    </dd>
+                    <dt><span lang="en">Methods</span><span lang="nl">Methoden</span><span lang="de">Methoden</span></dt>
+                    <dd>
+                        <span lang="en">Card sorting + task-based usability test</span>
+                        <span lang="nl">Card sorting + task-based usability test</span>
+                        <span lang="de">Card Sorting + aufgabenbasierter Usability-Test</span>
+                    </dd>
+                    <dt><span lang="en">Duration</span><span lang="nl">Tijdsduur</span><span lang="de">Dauer</span></dt>
+                    <dd>
+                        <span lang="en">Two weeks of fieldwork, June 2023</span>
+                        <span lang="nl">Twee weken veldwerk, juni 2023</span>
+                        <span lang="de">Zwei Wochen Feldarbeit, Juni 2023</span>
+                    </dd>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 02 Research -->
+        <section id="onderzoek">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">02</span>
+                        <span class="cs-section-head__label">Research</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Research &amp; test plan</span>
+                        <span lang="nl">Onderzoek &amp; testplan</span>
+                        <span lang="de">Research &amp; Testplan</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        Eight tests were conducted online with staff from four
+                        organisational units: Science, Veterinary Medicine,
+                        Humanities and the University Corporate Office. Role profiles
+                        ranged from IT support to functional manager and administrator &mdash;
+                        deliberately chosen to cover the breadth of the approver audience.
+                    </p>
+                    <p>
+                        The sessions combined a <strong>card sorting</strong> with a
+                        <strong>task-based test</strong> on the Axure prototype, so
+                        mental models and actual behaviour could be compared side by side.
+                    </p>
+                    <p><strong>Key scenarios:</strong></p>
+                    <ul>
+                        <li>Card sorting: what is the minimum information you need to approve a request?</li>
+                        <li>Login &amp; workflow: which steps do you expect after being notified?</li>
+                        <li>Approval screen: describe the elements and their function</li>
+                        <li>Approve or reject &mdash; and abort the process mid-way</li>
+                        <li>Reject a request with justification</li>
+                    </ul>
+                </div>
+
+                <div lang="nl">
+                    <p>
+                        Er zijn acht tests online afgenomen met medewerkers van vier
+                        organisatieonderdelen: B&egrave;ta, Diergeneeskunde, Geesteswetenschappen
+                        en de Universitaire Bestuursdienst. Functieprofielen vari&euml;erden
+                        van ICT-ondersteuner tot functioneel beheerder en administrateur &mdash;
+                        bewust gekozen om de breedte van het beoordelaarsveld te dekken.
+                    </p>
+                    <p>
+                        De sessies combineerden een <strong>card sorting</strong> met een
+                        <strong>task-based test</strong> op het Axure-prototype, zodat
+                        mentale modellen en gedrag naast elkaar konden worden gelegd.
+                    </p>
+                    <p><strong>Kernscenario&rsquo;s:</strong></p>
+                    <ul>
+                        <li>Card sorting: welke informatie heb je minimaal nodig om een aanvraag te beoordelen?</li>
+                        <li>Inlogscherm &amp; workflow: welke stappen verwacht je na het ontvangen van een bericht?</li>
+                        <li>Beoordelingsscherm: benoem de elementen en hun functie</li>
+                        <li>Goed- of afkeuren &mdash; en het proces halverwege afbreken</li>
+                        <li>Een aanvraag afkeuren met toelichting</li>
+                    </ul>
+                </div>
+
+                <div lang="de">
+                    <p>
+                        Acht Tests wurden online mit Mitarbeitenden aus vier
+                        Organisationseinheiten durchgef&uuml;hrt: Naturwissenschaften,
+                        Veterin&auml;rmedizin, Geisteswissenschaften und dem Universit&auml;ts-
+                        Vorstandsb&uuml;ro. Die Rollenprofile reichten von IT-Support bis
+                        Functional Manager und Administrator &mdash; bewusst gew&auml;hlt,
+                        um die Breite der Zielgruppe abzudecken.
+                    </p>
+                    <p>
+                        Die Sitzungen kombinierten <strong>Card Sorting</strong> mit einem
+                        <strong>aufgabenbasierten Test</strong> am Axure-Prototyp, sodass
+                        mentale Modelle und tats&auml;chliches Verhalten direkt verglichen
+                        werden konnten.
+                    </p>
+                    <p><strong>Kernszenarien:</strong></p>
+                    <ul>
+                        <li>Card Sorting: welche Informationen brauchst du minimal, um einen Antrag zu bewerten?</li>
+                        <li>Login &amp; Workflow: welche Schritte erwartest du nach der Benachrichtigung?</li>
+                        <li>Genehmigungs-Screen: benenne die Elemente und ihre Funktion</li>
+                        <li>Genehmigen oder ablehnen &mdash; und den Prozess mittendrin abbrechen</li>
+                        <li>Einen Antrag mit Begr&uuml;ndung ablehnen</li>
+                    </ul>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Test plan / protocol</span>
+                        <span lang="nl">Artefact &mdash; Testplan / protocol</span>
+                        <span lang="de">Artefakt &mdash; Testplan / Protokoll</span>
+                    </div>
+                    <div class="cs-artifact__slot">
+                        <img src="" alt="[IMAGE: iam-testplan.jpg]" hidden>
+                        <span>[IMAGE: iam-testplan.jpg]</span>
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Combining card sorting with a task-based test in one session &mdash; so expectations (mental model) and behaviour (prototype interaction) could be compared in the same context.</span>
+                        <span lang="nl">Combinatie van card sorting en task-based test in &eacute;&eacute;n sessie &mdash; zo werden verwachtingen (mentaal model) en gedrag (prototype-interactie) binnen dezelfde context vergeleken.</span>
+                        <span lang="de">Card Sorting und aufgabenbasierter Test in einer Sitzung kombiniert &mdash; so liessen sich Erwartungen (mentales Modell) und Verhalten (Prototyp-Interaktion) im selben Kontext vergleichen.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 03 Findings -->
+        <section id="bevindingen">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">03</span>
+                        <span class="cs-section-head__label">Synthesis</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Findings &amp; synthesis</span>
+                        <span lang="nl">Bevindingen &amp; synthese</span>
+                        <span lang="de">Erkenntnisse &amp; Synthese</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>
+                        Quotes and observations were grouped per screen and clustered by
+                        theme. The card sort produced a clear ranking of information needs &mdash;
+                        most chosen: <em>request date</em> (100%), <em>requested role</em>
+                        (88%), <em>requester email</em> (75%), <em>deadline</em> (75%).
+                        Notably, email scored high in the sort but was called out as less
+                        important during the usability test &mdash; a signal that abstract
+                        preference and situational need don&rsquo;t always align.
+                    </p>
+                </div>
+
+                <div lang="nl">
+                    <p>
+                        Quotes en observaties zijn per scherm gebundeld en thematisch
+                        geclusterd. De card sorting leverde een duidelijke ranking van
+                        informatiebehoefte &mdash; het meest gekozen: <em>datum aanvraag</em> (100%),
+                        <em>aangevraagde rol</em> (88%), <em>email aanvrager</em> (75%),
+                        <em>termijn</em> (75%). Opvallend: e-mail scoorde hoog in de card sort
+                        maar werd in de usability test juist als minder belangrijk benoemd &mdash;
+                        een signaal dat abstracte voorkeur en situatieve behoefte niet
+                        altijd samenvallen.
+                    </p>
+                </div>
+
+                <div lang="de">
+                    <p>
+                        Zitate und Beobachtungen wurden pro Screen gruppiert und thematisch
+                        geclustert. Das Card Sorting lieferte eine klare Rangfolge der
+                        Informationsbed&uuml;rfnisse &mdash; am h&auml;ufigsten gew&auml;hlt:
+                        <em>Antragsdatum</em> (100 %), <em>beantragte Rolle</em> (88 %),
+                        <em>E-Mail Antragsteller</em> (75 %), <em>Frist</em> (75 %).
+                        Bemerkenswert: E-Mail wurde im Sort hoch bewertet, im Usability-Test
+                        aber als weniger wichtig benannt &mdash; ein Hinweis darauf, dass
+                        abstrakte Pr&auml;ferenz und situativer Bedarf nicht immer
+                        zusammenfallen.
+                    </p>
+                </div>
+
+                <div lang="en">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Issue</th><th>Severity</th><th>Recommendation</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Issue">Users didn&rsquo;t know where in the system they were</td><td data-label="Severity"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Recommendation">Breadcrumb or bold tab marking; clear distinction between &ldquo;request&rdquo; and &ldquo;approve&rdquo;</td></tr>
+                            <tr><td data-label="Issue">Next steps after approving / rejecting unclear</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">Show a visual workflow, including where a request goes after rejection</td></tr>
+                            <tr><td data-label="Issue">&ldquo;Requested by&rdquo; and &ldquo;requested for&rdquo; feel redundant or misplaced</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">More compact info blocks; &ldquo;requested for&rdquo; as a paragraph inside an overview block, not standalone</td></tr>
+                            <tr><td data-label="Issue">Required justification on rejection feels like extra work</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">Standard reasons as dropdown / checkboxes + free-text field; clearer required indicator than a red line</td></tr>
+                            <tr><td data-label="Issue">Green banner &ldquo;successfully saved&rdquo; disappears too fast and doesn&rsquo;t fit rejection</td><td data-label="Severity"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Recommendation">Intermediate screen or dismissible pop-up; align copy with the action (approve vs. reject)</td></tr>
+                            <tr><td data-label="Issue">FAQ links findable, but content too manual-like</td><td data-label="Severity"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Recommendation">Add functional context and process description, not just steps</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="nl">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Issue</th><th>Ernst</th><th>Aanbeveling</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Issue">Gebruikers wisten niet waar in het systeem ze zich bevonden</td><td data-label="Ernst"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Aanbeveling">Kruimelpad of vette tab-markering; duidelijk onderscheid tussen &ldquo;aanvraag&rdquo; en &ldquo;beoordelen&rdquo;</td></tr>
+                            <tr><td data-label="Issue">Vervolgstappen na goed- / afkeuren niet inzichtelijk</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Visuele workflow tonen, incl. waar de aanvraag naartoe gaat na afkeuring</td></tr>
+                            <tr><td data-label="Issue">&ldquo;Aangevraagd door&rdquo; en &ldquo;aangevraagd voor&rdquo; voelen dubbelop of onlogisch geplaatst</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Informatieblokken compacter; &ldquo;aangevraagd voor&rdquo; als alinea in overzichtsblok, niet los</td></tr>
+                            <tr><td data-label="Issue">Verplichte toelichting bij afkeuring voelt als extra werk</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Standaard redenen als dropdown / checkboxen + vrij tekstveld; verplicht-indicatie duidelijker dan een rood lijntje</td></tr>
+                            <tr><td data-label="Issue">Groen banner &ldquo;succesvol opgeslagen&rdquo; verdwijnt te snel en past niet bij afkeuring</td><td data-label="Ernst"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Aanbeveling">Tussenscherm of klikbare pop-up; tekst afstemmen op actie (goed- vs. afkeuren)</td></tr>
+                            <tr><td data-label="Issue">FAQ-links vindbaar, maar inhoudelijk te handleiding-achtig</td><td data-label="Ernst"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Aanbeveling">Functionele context en procesbeschrijving toevoegen, niet enkel stappen</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div lang="de">
+                    <table class="cs-priority" aria-label="Priority matrix">
+                        <thead><tr><th>Problem</th><th>Schweregrad</th><th>Empfehlung</th></tr></thead>
+                        <tbody>
+                            <tr><td data-label="Problem">Nutzer:innen wussten nicht, wo sie im System sind</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--critical">Critical</span></td><td data-label="Empfehlung">Breadcrumb oder fett markierter Tab; klare Unterscheidung zwischen &bdquo;Antrag&ldquo; und &bdquo;Genehmigen&ldquo;</td></tr>
+                            <tr><td data-label="Problem">Folgeschritte nach Genehmigung / Ablehnung unklar</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Visuellen Workflow zeigen, inkl. wohin der Antrag nach Ablehnung geht</td></tr>
+                            <tr><td data-label="Problem">&bdquo;Beantragt von&ldquo; und &bdquo;beantragt f&uuml;r&ldquo; wirken redundant oder unlogisch platziert</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Infobl&ouml;cke kompakter; &bdquo;beantragt f&uuml;r&ldquo; als Absatz im &Uuml;bersichtsblock, nicht als eigener Block</td></tr>
+                            <tr><td data-label="Problem">Pflicht-Begr&uuml;ndung bei Ablehnung wirkt wie Mehrarbeit</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Standard-Begr&uuml;ndungen als Dropdown / Checkboxen + Freitext; deutlichere Pflicht-Kennzeichnung als ein roter Strich</td></tr>
+                            <tr><td data-label="Problem">Gr&uuml;ner Banner &bdquo;erfolgreich gespeichert&ldquo; verschwindet zu schnell und passt nicht zur Ablehnung</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--major">Major</span></td><td data-label="Empfehlung">Zwischenseite oder schliessbares Pop-up; Text auf die Aktion abstimmen (Genehmigen vs. Ablehnen)</td></tr>
+                            <tr><td data-label="Problem">FAQ-Links auffindbar, aber inhaltlich zu anleitungslastig</td><td data-label="Schweregrad"><span class="cs-badge cs-badge--minor">Minor</span></td><td data-label="Empfehlung">Funktionalen Kontext und Prozessbeschreibung erg&auml;nzen, nicht nur Schritte</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <blockquote class="cs-quote">
+                    <span lang="en">&ldquo;I want to know what I should do &mdash; I can&rsquo;t see that here.&rdquo;</span>
+                    <span lang="nl">&bdquo;Ik wil weten wat ik moet doen, dat zie ik hier niet.&rdquo;</span>
+                    <span lang="de">&bdquo;Ich will wissen, was ich tun soll &mdash; das sehe ich hier nicht.&ldquo;</span>
+                    <span class="cs-quote__attr">
+                        <span lang="en">&mdash; Participant, approval screen</span>
+                        <span lang="nl">&mdash; Deelnemer, beoordelingsscherm</span>
+                        <span lang="de">&mdash; Teilnehmer, Genehmigungs-Screen</span>
+                    </span>
+                </blockquote>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Card sorting result</span>
+                        <span lang="nl">Artefact &mdash; Card sorting resultaat</span>
+                        <span lang="de">Artefakt &mdash; Card-Sorting-Ergebnis</span>
+                    </div>
+                    <div class="cs-artifact__slot cs-artifact__slot--image">
+                        <img src="../assets/images/artefacts/iam-card-sorting.png" alt="Card sorting bubble chart — information items ranked by how often participants picked them, shown as overlapping bubbles sized by frequency">
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Bubble chart of the card sorting result &mdash; bubble size = how often participants chose the item. &ldquo;Datum aanvraag&rdquo; picked by 100%, &ldquo;aangevraagde rol&rdquo; by 88%, email and deadline both 75%.</span>
+                        <span lang="nl">Bubble chart van het card-sorting-resultaat &mdash; grootte = hoe vaak deelnemers het item kozen. &ldquo;Datum aanvraag&rdquo; door 100%, &ldquo;aangevraagde rol&rdquo; door 88%, e-mail en termijn allebei 75%.</span>
+                        <span lang="de">Bubble-Chart des Card-Sorting-Ergebnisses &mdash; Gr&ouml;sse = wie oft Teilnehmende das Item w&auml;hlten. &bdquo;Datum aanvraag&ldquo; von 100%, &bdquo;aangevraagde rol&ldquo; von 88%, E-Mail und Frist beide 75%.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 04 Design -->
+        <section id="ontwerp">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">04</span>
+                        <span class="cs-section-head__label">Design</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Design &amp; prototyping</span>
+                        <span lang="nl">Ontwerp &amp; prototyping</span>
+                        <span lang="de">Design &amp; Prototyping</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p>The Axure prototype served both as test object and canvas for improvement proposals. Where useful, sketches were added to align IAM specialists, engineers and stakeholders. High-fi visual design was intentionally left out of scope &mdash; the goal was validating flow and information, not visual styling.</p>
+                </div>
+                <div lang="nl">
+                    <p>Het Axure-prototype diende als testobject &eacute;n als canvas voor verbetervoorstellen. Waar mogelijk zijn schetsen bijgeleverd om IAM-specialisten, engineers en stakeholders op &eacute;&eacute;n lijn te krijgen. High-fi visual design is bewust buiten scope gelaten &mdash; het doel was het valideren van flow en informatie, niet van visuele vormgeving.</p>
+                </div>
+                <div lang="de">
+                    <p>Der Axure-Prototyp diente sowohl als Testobjekt als auch als Leinwand f&uuml;r Verbesserungsvorschl&auml;ge. Wo n&uuml;tzlich, wurden Skizzen erg&auml;nzt, um IAM-Spezialist:innen, Engineers und Stakeholder auf eine Linie zu bringen. Hi-fi-Visual-Design wurde bewusst ausgeklammert &mdash; es ging um die Validierung von Flow und Informationen, nicht um das visuelle Styling.</p>
+                </div>
+
+                <div class="cs-beforeafter">
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Original</span><span lang="nl">Origineel</span><span lang="de">Original</span>
+                        </div>
+                        <div class="cs-beforeafter__slot cs-beforeafter__slot--image"><img src="../assets/images/artefacts/iam-approval-screen.png" alt="Original IAM approval screen prototype — shows Aanvragen/Beoordelen tabs at the top with no active-state highlight and dense info blocks below"></div>
+                        <figcaption>
+                            <span lang="en">Approval screen without clear location indicator &mdash; users didn&rsquo;t know if they were in &ldquo;request&rdquo; or &ldquo;approve&rdquo;.</span>
+                            <span lang="nl">Beoordelingsscherm zonder duidelijke locatie-aanduiding &mdash; gebruikers wisten niet of ze in &ldquo;aanvraag&rdquo; of &ldquo;beoordelen&rdquo; zaten.</span>
+                            <span lang="de">Genehmigungs-Screen ohne klare Ortsanzeige &mdash; Nutzer:innen wussten nicht, ob sie in &bdquo;Antrag&ldquo; oder &bdquo;Genehmigen&ldquo; waren.</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Sketch / prototype</span><span lang="nl">Schets / prototype</span><span lang="de">Skizze / Prototyp</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: iam-sketch-breadcrumb.jpg]" hidden><span>[IMAGE: iam-sketch-breadcrumb.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Breadcrumb at the top + bold mark on the active tab.</span>
+                            <span lang="nl">Kruimelpad bovenaan + vette markering van het actieve tabblad.</span>
+                            <span lang="de">Breadcrumb oben + fette Markierung des aktiven Tabs.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="cs-beforeafter">
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Original</span><span lang="nl">Origineel</span><span lang="de">Original</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: iam-original-afkeuren.jpg]" hidden><span>[IMAGE: iam-original-afkeuren.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Rejection required a free-text field, even for recurring reasons.</span>
+                            <span lang="nl">Afkeuren vereiste een vrij tekstveld, zelfs voor vaak terugkerende redenen.</span>
+                            <span lang="de">Ablehnung verlangte ein Freitextfeld, sogar f&uuml;r wiederkehrende Gr&uuml;nde.</span>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <div class="cs-beforeafter__label">
+                            <span lang="en">Sketch / prototype</span><span lang="nl">Schets / prototype</span><span lang="de">Skizze / Prototyp</span>
+                        </div>
+                        <div class="cs-beforeafter__slot"><img src="" alt="[IMAGE: iam-sketch-afkeuren.jpg]" hidden><span>[IMAGE: iam-sketch-afkeuren.jpg]</span></div>
+                        <figcaption>
+                            <span lang="en">Standard reasons as checkable options + optional free-text justification.</span>
+                            <span lang="nl">Standaard redenen als aan te vinken opties + optioneel vrij toelichtingsveld.</span>
+                            <span lang="de">Standard-Gr&uuml;nde als anklickbare Optionen + optionales Freitextfeld.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <figure class="cs-artifact">
+                    <div class="cs-artifact__label">
+                        <span lang="en">Artefact &mdash; Screen sketches</span>
+                        <span lang="nl">Artefact &mdash; Schermschetsen</span>
+                        <span lang="de">Artefakt &mdash; Screen-Skizzen</span>
+                    </div>
+                    <div class="cs-artifact__gallery">
+                        <div class="cs-artifact__slot">[IMAGE: iam-sketch-1.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: iam-sketch-2.jpg]</div>
+                        <div class="cs-artifact__slot">[IMAGE: iam-sketch-3.jpg]</div>
+                    </div>
+                    <figcaption class="cs-artifact__caption">
+                        <span lang="en">Sketches for breadcrumb, more compact info blocks and a clearer confirmation pop-up.</span>
+                        <span lang="nl">Schetsen voor kruimelpad, compactere informatieblokken, en verduidelijking van de bevestigings-pop-up.</span>
+                        <span lang="de">Skizzen f&uuml;r Breadcrumb, kompaktere Infobl&ouml;cke und ein klareres Best&auml;tigungs-Pop-up.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 05 Impact -->
+        <section id="impact">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">05</span>
+                        <span class="cs-section-head__label">Impact</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Impact &amp; handover</span>
+                        <span lang="nl">Impact &amp; overdracht</span>
+                        <span lang="de">Impact &amp; &Uuml;bergabe</span>
+                    </h2>
+                </header>
+
+                <div class="cs-metrics">
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">8</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">UX tests in two weeks</span>
+                            <span lang="nl">UX-tests in twee weken</span>
+                            <span lang="de">UX-Tests in zwei Wochen</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">4</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Faculties / units covered</span>
+                            <span lang="nl">Faculteiten / organisatieonderdelen</span>
+                            <span lang="de">Fakult&auml;ten / Einheiten abgedeckt</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">6</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Role profiles covered</span>
+                            <span lang="nl">Functieprofielen gedekt</span>
+                            <span lang="de">Rollenprofile abgedeckt</span>
+                        </span>
+                    </div>
+                    <div class="cs-metric">
+                        <span class="cs-metric__value">100%</span>
+                        <span class="cs-metric__label">
+                            <span lang="en">Of recommendations adopted in next prototype</span>
+                            <span lang="nl">Van aanbevelingen in volgende prototype-iteratie</span>
+                            <span lang="de">Der Empfehlungen in der n&auml;chsten Prototyp-Iteration</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div lang="en"><p>Recommendations were delivered as concrete actions per screen, so the IAM team could immediately hand them to developers. Central themes for further iterations: <strong>give users a helping hand</strong>, <strong>clarify context and location</strong>, and <strong>make content more compact and relevant</strong>.</p></div>
+                <div lang="nl"><p>De aanbevelingen zijn opgeleverd als concrete acties per scherm, zodat het IAM-team direct met ontwikkelaars aan de slag kon. Centrale thema&rsquo;s voor verdere iteraties: <strong>gebruikers een helpend handje geven</strong>, de <strong>context en locatie verduidelijken</strong>, en <strong>inhoud compacter en relevanter</strong> maken.</p></div>
+                <div lang="de"><p>Die Empfehlungen wurden als konkrete Aktionen pro Screen geliefert, sodass das IAM-Team sie direkt an die Entwickler:innen &uuml;bergeben konnte. Zentrale Themen f&uuml;r weitere Iterationen: <strong>Nutzer:innen an die Hand nehmen</strong>, <strong>Kontext und Ort verdeutlichen</strong> und <strong>Inhalte kompakter und relevanter</strong> machen.</p></div>
+            </div>
+        </section>
+
+        <!-- 06 Reflection -->
+        <section id="reflectie">
+            <div class="cs-container">
+                <header class="cs-section-head">
+                    <div class="cs-section-head__meta">
+                        <span class="cs-section-head__num">06</span>
+                        <span class="cs-section-head__label">Reflection</span>
+                    </div>
+                    <h2>
+                        <span lang="en">Reflection</span>
+                        <span lang="nl">Reflectie</span>
+                        <span lang="de">Reflexion</span>
+                    </h2>
+                </header>
+
+                <div lang="en">
+                    <p><strong>What went well:</strong> combining card sorting with a usability test was powerful &mdash; it surfaced the gap between what people <em>say</em> they want and what they actually use. That gave the recommendations more ground than either method alone.</p>
+                    <p><strong>What was difficult:</strong> the diversity of approvers (from IT to admin) meant some recommendations carried tension between simple defaults and flexibility. Making that trade-off explicit in the report was important.</p>
+                    <p><strong>What this project changed:</strong> <span class="cs-todo">[Lin fills in]</span>.</p>
+                    <p class="accent">This project shows how qualitative research with a small, carefully chosen group can produce directional insights for a complex, organisation-wide system.</p>
+                </div>
+
+                <div lang="nl">
+                    <p><strong>Wat goed ging:</strong> card sorting en usability test combineren werkte sterk &mdash; het maakte de discrepantie zichtbaar tussen wat mensen z&eacute;ggen te willen en wat ze daadwerkelijk gebruiken. Dit gaf de aanbevelingen meer grond dan &eacute;&eacute;n methode alleen gedaan zou hebben.</p>
+                    <p><strong>Wat lastig was:</strong> de diversiteit van beoordelaars (van ICT tot administratie) betekende dat sommige aanbevelingen een spanning hielden tussen simpele defaults en flexibiliteit. Die trade-off expliciet maken in het rapport was belangrijk.</p>
+                    <p><strong>Wat dit project veranderde:</strong> <span class="cs-todo">[Lin vult in]</span>.</p>
+                    <p class="accent">Dit project laat zien hoe kwalitatief onderzoek met een kleine, zorgvuldig gekozen groep al richtinggevende inzichten voor een complex organisatie-breed systeem oplevert.</p>
+                </div>
+
+                <div lang="de">
+                    <p><strong>Was gut lief:</strong> Card Sorting mit einem Usability-Test zu kombinieren, war sehr stark &mdash; es machte sichtbar, wo das, was Menschen <em>sagen</em>, dass sie wollen, und das, was sie tats&auml;chlich nutzen, auseinanderf&auml;llt. Das gab den Empfehlungen mehr Fundament als eine Methode allein.</p>
+                    <p><strong>Was schwierig war:</strong> die Vielfalt der Genehmigenden (von IT bis Administration) bedeutete, dass manche Empfehlungen eine Spannung zwischen einfachen Defaults und Flexibilit&auml;t hielten. Dieses Trade-off im Bericht explizit zu machen, war wichtig.</p>
+                    <p><strong>Was dieses Projekt ver&auml;ndert hat:</strong> <span class="cs-todo">[Lin erg&auml;nzt]</span>.</p>
+                    <p class="accent">Dieses Projekt zeigt, wie qualitative Research mit einer kleinen, sorgf&auml;ltig ausgew&auml;hlten Gruppe schon richtungsweisende Insights f&uuml;r ein komplexes, organisationsweites System liefert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cs-next">
+            <div class="cs-container">
+                <h3>
+                    <span lang="en">Next case study</span>
+                    <span lang="nl">Volgende case study</span>
+                    <span lang="de">N&auml;chste Case Study</span>
+                </h3>
+                <p>
+                    <span lang="en">See how service blueprints mapped the digital assessment chain across seven faculties.</span>
+                    <span lang="nl">Lees hoe service blueprints de digitale toetsketen over zeven faculteiten zichtbaar maakten.</span>
+                    <span lang="de">Lies, wie Service Blueprints die digitale Pr&uuml;fungskette &uuml;ber sieben Fakult&auml;ten sichtbar gemacht haben.</span>
+                </p>
+                <a href="digitaal-toetsen.html" class="btn btn--primary">
+                    <span lang="en">Digital assessment &mdash; Lecturer Journey</span>
+                    <span lang="nl">Digitaal toetsen &mdash; Docent Journey</span>
+                    <span lang="de">Digitale Pr&uuml;fungen &mdash; Dozenten-Journey</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="../index.html" class="footer__logo">Lin<span class="accent">.</span></a>
+            <p class="footer__text">
+                <span lang="en">&copy; 2026 Lin M&ouml;dinger. All rights reserved.</span>
+                <span lang="nl">&copy; 2026 Lin M&ouml;dinger. Alle rechten voorbehouden.</span>
+                <span lang="de">&copy; 2026 Lin M&ouml;dinger. Alle Rechte vorbehalten.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/i18n.js"></script>
+</body>
+</html>
